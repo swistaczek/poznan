@@ -7,7 +7,7 @@ updated: 2026-12-10
 
 # Jacek Jaśkowiak - biogram zweryfikowany
 
-Prezydent Miasta Poznania od grudnia 2014 r. (3. kadencja, do 2029). Karta zastępuje część biograficzną eseju [`prezydent-jaskowiak.md`](./prezydent-jaskowiak.md) (04.05.2026, część niezweryfikowana). Zakres: rola publiczna i to, co sam opublikował w wywiadzie-rzece i mediach. Stan 10.12.2026, dostęp do źródeł 10.12.2026.
+Prezydent Miasta Poznania od grudnia 2014 r. (3. kadencja, do 2029). Karta zastępuje część biograficzną eseju [`prezydent-jaskowiak.md`](./prezydent-jaskowiak.md) (04.05.2026, część niezweryfikowana). Zakres: rola publiczna i to, co sam opublikował w wywiadzie-rzece i mediach. Stan 10.12.2026, dostęp do źródeł 10.12.2026. Kontrowersje i opinie stron (afera ZDM, referendum, finanse, transport, hałas, zieleń, Kościół, wybory): [`prezydent-jaskowiak-kontrowersje/`](./prezydent-jaskowiak-kontrowersje/index.md).
 
 Oznaczenia: [3+] / [2] / [1] = liczba niezależnych źródeł; [KS] = jego słowa w książce "Dżej Dżej" (autoryzowane, ale jedno źródło; przedruki fragmentów w Miastopoznaj, natemat, OKO.press nie są niezależnym potwierdzeniem); [O] = opinia, nie fakt; [do weryfikacji] = sprzeczne lub słabe źródło.
 
@@ -73,6 +73,8 @@ Oznaczenia: [3+] / [2] / [1] = liczba niezależnych źródeł; [KS] = jego słow
 
 ## Wypowiedzi i kontrowersje (chronologicznie)
 
+Skrót. Pełne zestawienie ze stanowiskami stron: [`prezydent-jaskowiak-kontrowersje/`](./prezydent-jaskowiak-kontrowersje/index.md).
+
 - 2015: pierwszy prezydent dużego miasta w Marszu Równości, od 2018 patronat honorowy; przezwisko "Tęczowy Jacek" (w książce "Tęczowy Jacuś"). O zmianie poglądów na stypendium w Bielefeld 1988: "Zmieniamy się wszyscy" (s. 237). [3+]
 - 2016: odmowa apelu smoleńskiego na 60. rocznicy Czerwca '56, rezygnacja z asysty wojskowej, konflikt z MON i wojewodą ([Gazeta Prawna](https://www.gazetaprawna.pl/wiadomosci/artykuly/950937,prezydent-poznania-nie-chce-watku-smolenskiego-na-uroczystosciach-czerwca-56.html)). O kazaniu na mszy rocznicowej: biskup "zrównał mnie prawie z hitlerowskim namiestnikiem Arthurem Greiserem", chciał wyjść, nie wyszedł przez wzgląd na kombatantów (s. 15). [3+]
 - 2016: do kibiców Lecha i o Kościele: "Nie będę rozmawiał ani z kibicami, ani z Kościołem z pozycji klęczącej" ([SportoweFakty 21.04.2016](https://sportowefakty.wp.pl/pilka-nozna/595782/prezydent-poznania-odpowiada-kibicom-nie-bede-rozmawial-w-pozycji-kleczacej)); spór o figurę Chrystusa przed kościołem NSPJ na Jeżycach. [2]
@@ -108,6 +110,6 @@ Oznaczenia: [3+] / [2] / [1] = liczba niezależnych źródeł; [KS] = jego słow
 - [`prezydent-jaskowiak.md`](./prezydent-jaskowiak.md) (04.05.2026) to esej wygenerowany przez LLM; oceny i część faktów niezweryfikowane. Rozbieżności: nazwisko liderki Stowarzyszenia Plac Wolności (RMF24 02.2026: Anna Sokolnicka-Elzanowska); przypis 3 eseju to inna książka ("Miejskie strachy"), nie biografia; "serwisy Radia Poznań w tramwajach" i data walki z Masternakiem niepotwierdzone.
 - Potwierdzone w przedruku Miastopoznaj (11.10.2017): "To, że potrafiłem manipulować ludźmi" i "Kluczowe znaczenie dla mnie miało to, czy ktoś mi dobrze płaci". Niepotwierdzone, tylko w komentarzu czytelnika pod audycją Radia Poznań: "biznes to gra drapieżników", "żołnierz do wynajęcia", "woda sodowa uderzyła mi do głowy"; przed użyciem sprawdzić w książce.
 - "Szybkie samochody, szybkie pieniądze, szybkie kobiety...": jego słowa z opowieści o latach 90. i piosence "Konfesjonał" (przedruk Miastopoznaj). Tekst piosenki tej frazy nie zawiera ([kaczmarski.art.pl](https://www.kaczmarski.art.pl/tworczosc/wiersze/konfesjonal/)), więc nie przypisywać jej Kaczmarskiemu.
-- Niepotwierdzone, nie używać: hasło "Wszystko albo nic", przezwisko "Betonowy Jacek".
+- Niepotwierdzone, nie używać: hasło "Wszystko albo nic". Przezwisko "Betonowy Jacek" potwierdzone jako określenie przeciwników ([TVN24 22.02.2024](https://tvn24.pl/poznan/wybory-samorzadowe-poznan-2024-kandydaci-na-prezydenta-st7783379)).
 - Pełnego tekstu książki nie czytano; fakty [KS] z fragmentu wydawcy i przedruków (Miastopoznaj, natemat, Poznań Spoza Kamery, OKO.press). Wywiady "Wyborczej" (paywall) tylko w omówieniach.
 - Karta celowo pomija życie rodzinne i prywatne.
