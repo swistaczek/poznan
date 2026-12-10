@@ -26,6 +26,7 @@ Spotkanie Prezydenta Miasta Poznania z Radą Osiedla Jeżyce i mieszkańcami, 10
 - [**Hałas tramwajowy**](halas/) — pomiary, skargi do WIOŚ, wezwania do MPK, droga cywilna.
 - [**Chodniki**](chodniki/) - jakość odtworzeń nawierzchni po robotach w pasie drogowym, odbiory i kary ZDM (sprawa: chodnik przy nr 115).
 - [**Spotkania**](spotkania/2026-12-10_prezydent-rada-osiedla-jezyce/index.md) - przygotowanie do spotkań z władzami miasta (10.12.2026: Prezydent z Radą Osiedla Jeżyce i mieszkańcami).
+- [**Wykroczenia drogowe**](wykroczenia/) - jazda i postój pojazdów dostawczych na chodniku (sprawa: dostawy do sklepu przy nr 102); adresaci Policja i Straż Miejska.
 
 Dalsze obszary (uspokojenie ruchu, rowery, przestrzeń publiczna) — według potrzeb.
 
