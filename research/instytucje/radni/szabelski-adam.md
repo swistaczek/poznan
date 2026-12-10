@@ -5,7 +5,7 @@ tier: 1.5
 frakcja: do weryfikacji (prawdopodobnie KO lub Trzecia Droga)
 okreg: do weryfikacji
 ocena: potencjal — dane i strategia Poznan 2040+ polityka mlodych
-updated: 2026-10-17
+updated: 2026-10-29
 source_dialog: ../13-radni-dialog/03b-portrety-pozostali.md
 source_mapa: ../13-radni-dialog/04-mapa-mianownikow.md
 ---
@@ -89,15 +89,17 @@ Data-driven policy: wyniki z badam.poznan.pl, raporty o stanie miasta, twarde st
 
 ## Aktualizacje
 
+- **2026-10-19 — kadry oświaty.** RMP publikuje odpowiedź UMP na pytania radnego:428,12 etatu wakatów na 1.10;201 osób z prawem do emerytury w 2027;1032 nauczycieli poniżej 30 lat. Data pierwotnej odpowiedzi i metodologia nieustalone; osoby i etaty to różne miary. [RMP](https://www.poznan.pl/mim/rm/news,1202/liczba-wakatow-w-placowkach-oswiatowych,288610.html) · [raport](../../monitoring-poznan/2026/10/2026-10-20.md).
+
 ### Interpelacje BIP
 
-- **2026-10-15 — RM-VI.0003.349.2026.** Wniosek o analizę środków w budżecie 2027 na rondo F. Jaśkowiaka od Radojewa. Radny wskazuje kosztorys około 11 mln zł i 6 mln zł osiedla na powiązany chodnik; interpelacja nie potwierdza uchwalonych wydatków. Dokument/wpływ 2026-10-15; odczyt 16–17.10, publikacja nieustalona. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-budowy-ronda-przy-ul-f-jaskowiaka-2026-10-15,NT00082CCE/) · [raport 16.10](../../monitoring-poznan/2026/10/2026-10-16.md) · [raport 17.10](../../monitoring-poznan/2026/10/2026-10-17.md) <!-- bip-interpelacja:NT00082CCE -->
+- **2026-10-15 — RM-VI.0003.349.2026.** Wniosek o środki na rondo Jaśkowiaka/Radojewo. Derech 28.10: dokumentacja 2024, obecna potrzeba finansowania ok. 14 mln zł obejmuje wykupy/PIM. Wniosek 2025 nie trafił do WPF; ZDM ponowił go do budżetu 2027. Bez przyznania środków i terminu robót. BIP wpływ 15.10, odpowiedź wskazuje 16.10; odczyt 29.10, publikacja nieustalona. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082CCE) · [raport](../../monitoring-poznan/2026/10/2026-10-29.md) <!-- bip-interpelacja:NT00082CCE -->
 
 - **2026-10-29 — RM-VI.0003.348.2026.** Derech 29.10: PIM projektuje chodnik Naramowicka od Łopianowej do zjazdu przy nr 369; ZRID planowany na II kwartał 2027. ZDM zabezpieczył ok. 4 mln zł, wstępny szacunek PIM całości ok. 8 mln (wykupy/projekt/nadzór/roboty). ZDM nie potwierdza podania 2,5 mln na spotkaniu 30.09. Bez zapewnienia pełnego finansowania/terminu budowy. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082CBE) · [raport](../../monitoring-poznan/2026/10/2026-10-30.md) <!-- bip-interpelacja:NT00082CBE -->
 
-- **2026-10-14 — RM-VI.0003.345.2026.** Wniosek o analizę podwyżek wynagrodzeń wicedyrektorów szkół i dodatkowych środków na rozwój oraz szkolenia. Kwot i terminu nie podano; bez decyzji finansowej. Dokument/wpływ 2026-10-14; odczyt 16–17.10, publikacja nieustalona. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-wzmocnienia-roli-wicedyrektorow-poznanskich-szkol,NT00082C46/) · [raport 16.10](../../monitoring-poznan/2026/10/2026-10-16.md) · [raport 17.10](../../monitoring-poznan/2026/10/2026-10-17.md) <!-- bip-interpelacja:NT00082C46 -->
+- **2026-10-14 — RM-VI.0003.345.2026.** Wniosek o wzmocnienie roli wicedyrektorów szkół. Odpowiedź Bartosza Derecha22.10: dążenie do zmiany dodatków, rozmowy ze związkami29.10; dofinansowanie doskonalenia ustalają dyrektorzy. Bez uzgodnionej podwyżki, kwoty i terminu wdrożenia. Wpływ BIP14.10, w odpowiedzi15.10; rozbieżność nierozstrzygnięta. Publikacja nieustalona, odczyt25.10. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082C46) · [raport](../../monitoring-poznan/2026/10/2026-10-25.md) <!-- bip-interpelacja:NT00082C46 -->
 
-- **2026-10-07 — RM-VI.0003.339.2026.** Wnosi o szczegółową analizę bezpieczeństwa ruchu, organizacji i infrastruktury na Lechickiej przy wyjeździe z Wilczego Młyna oraz przejściu dla pieszych. Interpelacja nie wskazuje kosztu ani terminu; brak potwierdzonej decyzji o przebudowie. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-bezpieczenstwa-na-ul-lechickiej,NT00082B2A/) · [raport](../../monitoring-poznan/2026/10/2026-10-09.md) <!-- bip-interpelacja:NT00082B2A -->
+- **2026-10-07 — RM-VI.0003.339.2026.** Wniosek o bezpieczeństwo na Lechickiej. Odpowiedź Bartosza Derecha22.10: MIR uznaje „all red” za docelowo optymalne; ZDM wskazuje całodobową sygnalizację trójkolorową od28.05 i pozytywną ocenę bezpieczeństwa. Bez decyzji wdrożenia „all red”, kwoty i terminu. Wpływ BIP7.10, w odpowiedzi8.10; publikacja nieustalona, odczyt25.10. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082B2A) · [raport](../../monitoring-poznan/2026/10/2026-10-25.md) <!-- bip-interpelacja:NT00082B2A -->
 
 - **2026-09-22 — RM-VI.0003.317.2026.** Bartosz Derech (2.10) wskazuje problemy kadrowe MPK: w lipcu linia 151 nie wykonała 75 kursów (realizacja 95,40%), od 27.07 kursowała co 30 minut; we wrześniu przywrócono 20 minut. Punktualność odjazdów z pętli styczeń–sierpień: 97,75%; na trasie miesięcznie 70,2–81,96%. ZDM wniósł o finansowanie Nowej Stoińskiego w budżecie 2027/WPF. Brak decyzji finansowej. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00081FF2) · [raport](../../monitoring-poznan/2026/10/2026-10-17.md) <!-- bip-interpelacja:NT00081FF2 -->
 - **2026-09-12 — RM-VI.0003.311.2026.** Bartosz Derech (28.09): podział działki 515 przy Rubinowej zatwierdzono 22.11.2024; wyspa 515/2 według ZDM nie spełnia wymogu 10 m odległości placu zabaw od ulic. Odstępstwo wymaga planu zagospodarowania, nie gwarantuje zgody i nie ma określonego terminu. Potrzebne byłyby też chodnik i nowa organizacja ruchu; teren obsadzono siedmioma drzewami w 2023. Nie zobowiązano się do budowy ani finansowania. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00081EEE) · [raport](../../monitoring-poznan/2026/10/2026-10-17.md) <!-- bip-interpelacja:NT00081EEE -->
