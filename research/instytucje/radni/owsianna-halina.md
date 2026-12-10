@@ -104,14 +104,16 @@ Myśli historiami konkretnych ludzi: zagrożonych pieszych, wykluczonych senior�
 
 ## Aktualizacje
 
+- **2026-10-16 — relacja o petycji.** Na komisji 15.10 proponowała uznać petycję o pomnik ofiar ludobójstwa na Wołyniu za bezzasadną i skierować do KKiN, wskazując braki proceduralne i nieokreślone finansowanie. Według RMP komisja nie rozstrzygnęła petycji (1/1/2); nie przypisujemy imiennych głosów. Publikacja16.10, dostęp 17.10. [RMP](https://www.poznan.pl/mim/rm/news,10522/nierozstrzygnieta-petycja,288512.html) · [raport 16.10](../../monitoring-poznan/2026/10/2026-10-16.md) · [raport 17.10](../../monitoring-poznan/2026/10/2026-10-17.md)
+
 ### Procedury miejskie
 
 - **2026-10-07 — petycja Batorego.** Podczas rozpatrywania petycji o procedurę planistyczną na Batorego odwołała się do wcześniejszego uchwalenia planu. Komisja zawiesiła decyzję; zasugerowano zainteresowanie Komisji Rewizyjnej, bez potwierdzonego zlecenia kontroli. [UMP, publikacja 8.10.2026](https://www.poznan.pl/mim/smartcity/news,10522/cztery-petycje,287770.html) · [raport](../../monitoring-poznan/2026/10/2026-10-09.md).
 
 ### Interpelacje BIP
 
-- **2026-09-08 — RM-VI.0003.307.2026.** Ponawia postulat urządzenia formalnego, bezpiecznego przejścia istniejącym przedeptem pod wiaduktem między Armii Poznań i Ku Cytadeli, w kontekście muzeum i zabudowy dawnej rzeźni. Brak odpowiedzi w BIP. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-przejscia-przez-ul-armii-poznan-do-ul-ku-cytadeli,NT00081E0E/) · [raport](../../monitoring-poznan/2026/09/2026-09-14.md) <!-- bip-interpelacja:NT00081E0E -->
-- **2026-08-24 — RM-VI.0003.299.2026.** Wniosek o przeznaczenie całego wpływu ZZM z dzierżawy Cytadeli na koncert na potrzeby parku oraz o wycenioną listę pilnych prac. Organizator i kwota są zaczernione w dokumencie. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-srodkow-finansowych-uzyskanych-z-dzierzawy-cytadeli-na-koncert,NT00081C2E/) · [raport](../../monitoring-poznan/2026/08/2026-08-27.md) <!-- bip-interpelacja:NT00081C2E -->
+- **2026-09-08 — RM-VI.0003.307.2026.** Odpowiedź Bartosza Derecha z 23.09: ZDM szacuje przejście Armii Poznań–Ku Cytadeli z doświetleniem, rampą, chodnikami i zabezpieczeniami na 650 tys. zł; szerszą przebudowę postulowaną przez RO Stare Winogrady na 8,8 mln zł. Wskazuje konieczność decyzji środowiskowej z uwagi na Natura 2000 i możliwą wycinkę. Nie podano finansowania ani terminu realizacji. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-przejscia-przez-ul-armii-poznan-do-ul-ku-cytadeli,NT00081E0E/) · [raport](../../monitoring-poznan/2026/10/2026-10-17.md) <!-- bip-interpelacja:NT00081E0E -->
+- **2026-08-24 — RM-VI.0003.299.2026.** Odpowiedź Natalii Weremczuk z 7.09: za dzierżawę Cytadeli organizator BitterSweet wpłacił 1 078 125,27 zł brutto do budżetu Miasta. Odrzucono automatyczne przypisanie całej kwoty parkowi; wskazano planowane środki na mostki, ogród miododajny i ogrody tematyczne w latach 2026–2027, bez nowego zobowiązania do zwiększenia nakładów. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-srodkow-finansowych-uzyskanych-z-dzierzawy-cytadeli-na-koncert,NT00081C2E/) · [raport](../../monitoring-poznan/2026/10/2026-10-17.md) <!-- bip-interpelacja:NT00081C2E -->
 
 ## Źródła pogłębione
 

@@ -5,7 +5,7 @@ tier: 2
 frakcja: KO
 okreg: 1
 ocena: inne priorytety — procedury planistyczne blad proceduralny
-updated: 2026-10-14
+updated: 2026-10-21
 source_operacyjny: ../12-rada-miasta-radni/04-profile-neutralni-przeciwnicy.md
 source_dialog: ../wyniki-14-radni-tier2-portrety.md
 ---
@@ -113,6 +113,8 @@ Strateg przestrzenny: myśli kategoriami makro-urbanistyki, wskaźników intensy
 
 ## Aktualizacje
 
+- **2026-10-19 — poprawka granic planu.** KPP przyjęła poprawkę Mikuły rozszerzającą o jedną działkę obszar przystąpienia do MPZP przy Dolnej Wildzie, Królowej Jadwigi, Drodze Dębińskiej i o.Mariana Żelazka; projekt z poprawką pozytywnie zaopiniowano. Numeru działki i imiennego głosowania relacja nie podaje. Bez uchwały RMP. Publikacja20.10, dostęp21.10. [RMP](https://www.poznan.pl/mim/rm/news,10522/teren-wokol-teatru-polskiego,288701.html) · [raport](../../monitoring-poznan/2026/10/2026-10-21.md)
+
 - **2026-10-12 — porządek KPP na 19.10.** Odpowiada za zaproszenie na opiniowanie czterech planów o 15:00, w tym Starego Koryta Warty; od 16:00 wspólnie z komisją promocji informacja o wdrażaniu uchwały krajobrazowej i orzecznictwie. Publikacja 12.10, 14:04; dostęp 14.10. Bez potwierdzonej opinii czy uchwalenia. [BIP](https://bip.poznan.pl/bip/kalsam.html?co=posiedzenie&id=99938) · [raport](../../monitoring-poznan/2026/10/2026-10-14.md)
 
 - **2026-09-02 — Park Golęcin.** Kierowana przez Mikułę KPP nie wydała opinii o PU 195 po dyskusji o obsłudze komunikacyjnej; kontynuację wyznaczono na 7 września. [RMP](https://www.poznan.pl/mim/brm/news,10522/miejscowe-plany,285437.html) · [raport](../../monitoring-poznan/2026/09/2026-09-04.md)
@@ -120,9 +122,11 @@ Strateg przestrzenny: myśli kategoriami makro-urbanistyki, wskaźników intensy
 
 ### Interpelacje BIP
 
+- **2026-09-28 — RM-VI.0003.325.2026.** Marcin Gołek (12.10): monitoring przy Głogowskiej 129 wymaga rozbudowy infrastruktury teletechnicznej, pozytywnej opinii służb i finansowania. WZKiB poprosił Policję i Straż Miejską o ocenę bezpieczeństwa oraz rozważenie dodatkowych patroli, a Radę Osiedla Św. Łazarz o opinię i możliwość finansowania. Brak decyzji o instalacji i terminu. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT000828D2) · [raport](../../monitoring-poznan/2026/10/2026-10-17.md) <!-- bip-interpelacja:NT000828D2 -->
+
 > Treść poszczególnych interpelacji, odpowiedzi zastępców prezydenta i wnioski operacyjne: [`mikula-interpelacje-analiza-2026-09.md`](mikula-interpelacje-analiza-2026-09.md).
 
-- **2026-09-01 — RM-VI.0003.302.2026.** Żąda kontroli wygrodzenia budowy i TOR między Dąbrowskiego, Janickiego, Barańczaka i Kościelną, wskazania terminu i obowiązków inwestora oraz pilnego utwardzonego, dostępnego przejścia. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-zapewnienia-bezpiecznego-dojscia-dla-pieszych-pomiedzy-ulicami-dabrowskiego-janickiego-baranczaka-i-koscielna,NT00081D1A/) · [raport](../../monitoring-poznan/2026/09/2026-09-04.md) <!-- bip-interpelacja:NT00081D1A -->
+- **2026-09-01 — RM-VI.0003.302.2026.** Bartosz Derech (14.09) opisał etapową czasową organizację ruchu przy Janickiego. Kontrola MIR 9.09 potwierdziła otwarcie wschodniego chodnika, ale przeszkody zgłoszono Policji i poproszono ZDM o kolejną kontrolę pasa. Procedowany był aneks nr 5 przedłużający realizację Janickiego; nowego terminu nie podano. Miasto wskazuje dostępne obejście Dąbrowskiego–Kościelna–Barańczaka. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00081D1A) · [raport](../../monitoring-poznan/2026/10/2026-10-17.md) <!-- bip-interpelacja:NT00081D1A -->
 - **2026-08-17 — RM-VI.0003.288.2026.** Dwudziestu radnych żąda harmonogramów, finansowania i zabezpieczeń dla północnego układu drogowego. Pismo z 28.08 odracza odpowiedź ze względu na zakres sprawy; nowego terminu nie podano. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-stanu-przygotowania-terminow-realizacji-i-finansowania-inwestycji-drogowych-w-polnocnej-czesci-poznania,NT000819EA/) · [raport](../../monitoring-poznan/2026/09/2026-09-04.md) <!-- bip-interpelacja:NT000819EA -->
 - **2026-07-07 — RM-VI.0003.236.2026.** Czternastu radnych pyta o czasową organizację ruchu na Rondzie Jana Nowaka-Jeziorańskiego i dojazd karetek. Prace miały zakończyć się 31 lipca, ruch wrócić 1 sierpnia. Tymczasowa przewiązka ma pozostać dla służb; brak środków na docelowy łącznik do szpitala. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-organizacji-ruchu-na-rondzie-jana-nowaka-jezioranskiego,NT00080A3E/) · [raport](../../monitoring-poznan/2026/08/2026-08-22.md) <!-- bip-interpelacja:NT00080A3E -->
 - **2026-06-30 — RM-VI.0003.231.2026.** Szesnastu radnych pyta o Obornicką, Nową Obornicką, Nową Szymanowskiego, Kurpińskiego, grunty, terminy i finansowanie. Pełna odpowiedź z 4 sierpnia potwierdza strategiczne korytarze, lecz brak harmonogramu i środków realizacyjnych; inwestor wystąpił o aneks, a przygotowanie węzła wydłużają projekt i decyzja środowiskowa. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-rozwoju-ukladu-drogowego-polnocnej-czesci-poznania,NT000808F2/) · [raport](../../monitoring-poznan/2026/08/2026-08-22.md) <!-- bip-interpelacja:NT000808F2 -->
