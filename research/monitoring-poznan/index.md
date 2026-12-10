@@ -8,6 +8,7 @@ Raporty zmian istotnych dla obywatelskiej kontroli miasta, filtrowane przez akty
 - [2026-11-03](2026/11/2026-11-03.md)
 - [2026-10-30](2026/10/2026-10-30.md) — Naramowicka, dodatki oświatowe, konsultacje MPZP i interpelacje; częściowy.
 - [2026-10-29](2026/10/2026-10-29.md) — XLI: szpitale, PMK, regulacje; odpowiedzi BIP i kontrola urzędu.
+- [2026-10-27 — NIEUKOŃCZONY](2026/10/2026-10-27.md)
 - [2026-10-26](2026/10/2026-10-26.md)
 - [2026-10-25](2026/10/2026-10-25.md) — PU276 wycofany, konsultacje MPU i odpowiedzi BIP; częściowy.
 - [2026-10-22](2026/10/2026-10-22.md)
