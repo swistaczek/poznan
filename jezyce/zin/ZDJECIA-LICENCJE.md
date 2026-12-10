@@ -29,16 +29,7 @@ Krótki adres strony pliku (podany w drobnym druku na s. 8 zinu): `https://commo
 - Data zdjęcia: 04.05.2023
 - Zmiany: kadr (pionowy wycinek fasady), zmniejszenie.
 
-## s. 3: ul. Wawrzyniaka
-
-- Plik w repo: [`sklad/img/p3-wawrzyniaka.jpg`](sklad/img/p3-wawrzyniaka.jpg)
-- Oryginał: "Ul. Wawrzyniaka, Poznań 2025, Jeżyce.jpg", https://commons.wikimedia.org/wiki/File:Ul._Wawrzyniaka,_Pozna%C5%84_2025,_Je%C5%BCyce.jpg (curid 169175641)
-- Autor: Subjectiveart
-- Licencja: CC0 1.0
-- Data zdjęcia: 03.07.2025
-- Zmiany: kadr, zmniejszenie.
-
-## s. 3: Teatr Nowy, ul. Dąbrowskiego
+## s. 2: Teatr Nowy, ul. Dąbrowskiego
 
 - Plik w repo: [`sklad/img/p3-teatr-nowy.jpg`](sklad/img/p3-teatr-nowy.jpg)
 - Oryginał: "Nowy Teatr na Jeżycach.jpg", https://commons.wikimedia.org/wiki/File:Nowy_Teatr_na_Je%C5%BCycach.jpg (curid 136548703)
@@ -73,15 +64,6 @@ Krótki adres strony pliku (podany w drobnym druku na s. 8 zinu): `https://commo
 - Licencja: CC BY-SA 4.0
 - Data zdjęcia: 05.09.2016
 - Zmiany: spikselowane tablice rejestracyjne, znak i numer boczny taksówki z herbem, naklejka reklamowa oraz numer telefonu na banerze balkonu; zmniejszenie.
-
-## s. 7: Stary Rynek z ratuszem
-
-- Plik w repo: [`sklad/img/p7-stary-rynek.jpg`](sklad/img/p7-stary-rynek.jpg)
-- Oryginał: "Stary Rynek w Poznaniu-3.jpg", https://commons.wikimedia.org/wiki/File:Stary_Rynek_w_Poznaniu-3.jpg (curid 50425062)
-- Autor: Koefbac
-- Licencja: CC BY-SA 4.0
-- Data zdjęcia: 30.07.2016
-- Zmiany: kadr (poziomy pas z ratuszem i kamienicami), zmniejszenie.
 
 ## Podpisy w zinie
 

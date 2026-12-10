@@ -217,96 +217,123 @@ ol.num > li::before {
   display: flex; justify-content: space-between;
 }
 
-/* ================= STRONA 2 ================= */
-.p2 .ph-float { float: left; width: 60mm; margin: 0.8mm 4.4mm 2mm 0; }
-.p2 .ph-float img { height: 89mm; object-position: 50% 50%; }
-.p2 p { font-size: 10pt; line-height: 13.2pt; }
-.p2 p.lead { font-size: 10.8pt; line-height: 13.8pt; }
-.p2 .box p { font-size: 9.5pt; line-height: 12.4pt; }
-.p2 .pull {
-  clear: both; font-family: 'Archivo Black', sans-serif; font-size: 12.5pt; line-height: 14.5pt;
-  text-transform: uppercase; color: var(--brick); margin: 2.2mm 0 2.8mm; padding: 2mm 0;
-  border-top: 0.6mm solid var(--ink); border-bottom: 0.6mm solid var(--ink); text-wrap: balance;
-}
-.p2 .box { margin-top: auto; }
+/* ================= STRONA 2: wstep + za co kochamy ================= */
+.p2 .ph-float { float: left; width: 41mm; margin: 0.8mm 3.6mm 1.2mm 0; }
+.p2 .ph-float img { height: 54mm; object-position: 50% 30%; }
+.p2 p { font-size: 9.6pt; line-height: 12.4pt; }
+.p2 p.lead { font-size: 10.2pt; line-height: 13pt; }
+.p2 h2.sub { clear: both; font-size: 15pt; line-height: 16pt; margin: 2.4mm 0 1.8mm; }
+.p2 ul.sq > li { font-size: 9.3pt; line-height: 11.9pt; margin-bottom: 0.9mm; }
+.p2 .wide { margin-top: auto; }
+.p2 .wide img { height: 27mm; object-position: 50% 50%; }
 
-/* ================= STRONA 3 ================= */
-.p3 .top { display: flex; gap: 4mm; align-items: stretch; margin-bottom: 1.5mm; }
-.p3 .top .box { flex: 1; }
-.p3 .top .box h3 { font-size: 13pt; line-height: 14pt; color: var(--brick); }
-.p3 .top .box ul.sq > li { font-size: 9pt; line-height: 11.4pt; margin-bottom: 1mm; }
-.p3 .top figure { width: 37mm; flex: none; display: flex; flex-direction: column; }
-.p3 .top figure img { height: auto; flex: 1; min-height: 0; object-position: 50% 50%; }
-.p3 h2 { font-size: 16pt; line-height: 17pt; margin-top: 2.6mm; margin-bottom: 2.2mm; }
-.p3 > .main > ul.sq > li { margin-bottom: 1mm; }
-.p3 .wide img { height: 34mm; object-position: 50% 50%; }
-.p3 .wide { margin-top: auto; }
+/* ================= STRONA 3: ludzie + wydarzenia ================= */
+.p3 h2 { font-size: 17pt; line-height: 18pt; margin-bottom: 1.6mm; }
+.p3 .intro { font-size: 9.4pt; line-height: 11.8pt; margin-bottom: 2mm; font-style: italic; }
+.p3 .people p { font-size: 9pt; line-height: 11.3pt; margin-bottom: 1.3mm; }
+.p3 .people b.k { color: var(--brick); }
+.p3 h2.sub { font-size: 15pt; line-height: 16pt; margin: 3.2mm 0 1.6mm; }
+ul.ev { list-style: none; margin: 0; padding: 0; }
+ul.ev > li { font-size: 9pt; line-height: 11.2pt; padding: 0.55mm 0 0.6mm 3.2mm; border-left: 0.9mm solid var(--yellow); margin-bottom: 0.8mm; text-wrap: pretty; }
+ul.ev > li b { font-family: "Archivo Black", sans-serif; font-weight: 400; font-size: 8.6pt; letter-spacing: 0.1pt; }
+.p3 .src { margin-top: auto; font-size: 8pt; line-height: 9.6pt; color: var(--ref); margin-bottom: 0; }
 
 /* ================= STRONA 4 ================= */
-.p4 .stats { display: flex; gap: 3mm; margin: 1mm 1.4mm 1.4mm 0; }
+.p4 .stats { display: flex; gap: 3mm; margin: 1mm 1.4mm 1.2mm 0; }
 .p4 .stat {
   flex: 1; border: 0.5mm solid var(--ink); box-shadow: 1.3mm 1.3mm 0 var(--brick);
-  padding: 1.6mm 2.6mm 1.6mm; display: flex; align-items: center; gap: 2.6mm;
+  padding: 1.4mm 2.6mm 1.4mm; display: flex; align-items: center; gap: 2.6mm;
 }
-.p4 .stat .big { font-family: 'Archivo Black', sans-serif; font-size: 27pt; line-height: 27pt; color: var(--brick); letter-spacing: -0.8pt; white-space: nowrap; }
+.p4 .stat .big { font-family: 'Archivo Black', sans-serif; font-size: 26pt; line-height: 26pt; color: var(--brick); letter-spacing: -0.8pt; white-space: nowrap; }
 .p4 .stat .big small { font-size: 12pt; letter-spacing: 0; }
 .p4 .stat .lab { font-size: 9pt; line-height: 11pt; }
 .p4 .stat .lab b { font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 8.8pt; display: block; }
-.p4 .src { font-size: 8pt; color: var(--ref); margin: 1.3mm 0 1.4mm; line-height: 10pt; }
+.p4 .src { font-size: 8pt; color: var(--ref); margin: 1.2mm 0 1mm; line-height: 10pt; }
 .p4 .who { font-weight: 700; color: var(--ink); }
-.p4 .fl { float: right; width: 58mm; margin: 0.8mm 0 1.5mm 4mm; }
-.p4 .fl img { height: 42mm; object-position: 50% 50%; }
+.p4 .fl { float: right; width: 52mm; margin: 0.8mm 0 1mm 3.6mm; }
+.p4 .fl img { height: 36mm; object-position: 50% 50%; }
 .p4 h2 { font-size: 19pt; line-height: 19.5pt; }
-.p4 .txt { margin-top: 1.2mm; }
-.p4 .box { margin-top: auto; }
-.p4 .box ol.num > li { margin-bottom: 1.3mm; font-size: 9.2pt; line-height: 11.6pt; }
+.p4 .txt { margin-top: 1mm; }
+.p4 .txt p { font-size: 9.3pt; line-height: 12pt; }
+.p4 .tt { clear: both; margin: auto 0 1.3mm; display: flex; justify-content: space-between; align-items: baseline; }
+.p4 .tt h3 { margin: 0; color: var(--ink); font-size: 11pt; }
+.p4 .tt .next { font-size: 9pt; }
+.p4 table.prom { font-size: 9pt; line-height: 10.9pt; }
+.p4 table.prom td { padding: 1mm 1.5mm 1.1mm; }
 
 /* ================= STRONA 5 ================= */
-.p5 .blk { margin-bottom: 1mm; }
-.p5 .blk h3 { margin-top: 2mm; }
-.p5 .fl { float: right; margin: 0.8mm 0 1.6mm 4mm; }
-.p5 .fl.wiad { width: 38mm; }
-.p5 .fl.wiad img { height: 50.6mm; }
-.p5 .fl.chaos { width: 52mm; }
-.p5 .fl.chaos img { height: 39mm; }
+.p5 .blk { margin-bottom: 0.6mm; }
+.p5 .blk h3 { margin-top: 1.8mm; }
+.p5 .blk p { font-size: 9.4pt; line-height: 12.1pt; }
+.p5 .fl { float: right; margin: 0.8mm 0 1.4mm 4mm; }
+.p5 .fl.wiad { width: 36mm; }
+.p5 .fl.wiad img { height: 47mm; }
+.p5 .fl.chaos { width: 50mm; }
+.p5 .fl.chaos img { height: 36mm; }
 .p5 .end { clear: both; }
 
-/* ================= STRONA 6: tabela ================= */
-.p6 .intro { margin-bottom: 2.2mm; }
+/* ================= tabela obietnic ================= */
 table.prom { width: 100%; border-collapse: collapse; border: 0.5mm solid var(--ink); font-size: 9.6pt; line-height: 11.8pt; }
 table.prom th {
   background: var(--ink); color: #fff; text-align: left; vertical-align: bottom;
   font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 8pt; line-height: 9.5pt;
-  text-transform: uppercase; letter-spacing: 0.2pt; padding: 1.5mm 1.6mm 1.3mm;
+  text-transform: uppercase; letter-spacing: 0.2pt; padding: 1.3mm 1.5mm 1.1mm;
 }
 table.prom td { vertical-align: top; padding: 1.35mm 1.7mm 1.45mm; border-top: 0.25mm solid var(--ink); text-wrap: pretty; }
 table.prom td + td { border-left: 0.25mm solid var(--ink); }
 table.prom tr:nth-child(even) td { background: var(--y30); }
 table.prom td.st { font-weight: 600; }
 table.prom td.st .r { font-weight: 400; }
-table.prom col.c1 { width: 32%; } table.prom col.c2 { width: 31%; } table.prom col.c3 { width: 37%; }
+table.prom col.c1 { width: 25%; } table.prom col.c2 { width: 34%; } table.prom col.c3 { width: 41%; }
 table.prom td:first-child { font-weight: 700; }
-.p6 .note { margin-top: auto; font-style: italic; }
-.p6 .note .box { font-style: normal; }
 
-/* ================= STRONA 7 ================= */
-.p7 figure img { height: 49mm; object-position: 50% 50%; }
-.p7 .main > p, .p7 ol.num > li { font-size: 9.8pt; line-height: 12.8pt; }
-.p7 figure { margin-bottom: 2.6mm; }
-.p7 ol.num > li { margin-bottom: 1.7mm; }
-.p7 ol.num > li b { font-weight: 700; }
-.p7 .box { margin-top: auto; }
+/* ================= STRONA 6: Rada Osiedla, glosuj ================= */
+.p6 h2 { font-size: 18pt; line-height: 18.6pt; margin-bottom: 2mm; }
+.box.crit { border-color: var(--brick); border-width: 0.7mm; box-shadow: 1.3mm 1.3mm 0 var(--brick); padding: 2.2mm 2.8mm 2mm; }
+.p6 .crit p.lead { font-size: 9.6pt; line-height: 12.2pt; font-weight: 600; margin-bottom: 1.6mm; }
+.p6 .nums { display: flex; gap: 2.6mm; margin: 0 0 0.8mm; }
+.p6 .nums .n { flex: 1; background: var(--y30); border-left: 1.2mm solid var(--brick); padding: 1.2mm 2mm 1.2mm; }
+.p6 .nums .big { font-family: 'Archivo Black', sans-serif; font-size: 16pt; line-height: 17pt; color: var(--brick); letter-spacing: -0.4pt; white-space: nowrap; }
+.p6 .nums .lab { font-size: 9pt; line-height: 10.8pt; }
+.p6 .src2 { font-size: 8pt; line-height: 9.4pt; color: var(--ref); margin: 0 0 1.3mm; }
+.p6 .crit ul.sq > li { font-size: 9.2pt; line-height: 11.6pt; margin-bottom: 1mm; }
+.p6 .concl { font-size: 9.4pt; line-height: 11.9pt; margin: 1.4mm 0 0; padding-top: 1.3mm; border-top: 0.35mm solid var(--brick); }
+.p6 h3.vote { margin: auto 0 1mm; padding-top: 2.6mm; font-size: 12pt; line-height: 13pt; }
+.p6 > .main > p { font-size: 9.3pt; line-height: 11.9pt; margin-bottom: 1.3mm; }
+.p6 p.do { margin-bottom: 0; }
 
-/* ================= STRONA 8 ================= */
-.p8 ol.num > li { margin-bottom: 1.5mm; }
-.p8 .works { margin: 1.6mm 1.4mm 2.6mm 0; }
-.p8 .fine {
-  margin-top: auto; border-top: 0.6mm solid var(--ink); padding-top: 1.8mm;
-  font-size: 8pt; line-height: 9.6pt; display: flex; gap: 3.5mm;
+/* ================= STRONA 7: Archicom, chronologia ================= */
+.p7 h2 { font-size: 17.5pt; line-height: 18pt; margin-bottom: 1.8mm; }
+.p7 .lead { font-size: 9.4pt; line-height: 11.9pt; margin-bottom: 1.8mm; font-weight: 400; }
+ul.tl { list-style: none; margin: 0 0 0 1.2mm; padding: 0 0 0 3.4mm; border-left: 0.6mm solid var(--ink); }
+ul.tl > li { position: relative; font-size: 9pt; line-height: 11.2pt; margin-bottom: 1mm; text-wrap: pretty; }
+ul.tl > li::before { content: ""; position: absolute; left: -4.75mm; top: 1.1mm; width: 2.1mm; height: 2.1mm; background: var(--brick); border-radius: 50%; }
+ul.tl > li > b:first-child { font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 8.6pt; color: var(--brick); margin-right: 1mm; }
+.p7 .eff { margin: 2mm 1.4mm 0 0; padding: 1.8mm 2.6mm 1.7mm; }
+.p7 .eff p { font-size: 9.2pt; line-height: 11.6pt; }
+.p7 .fair { margin: auto 0 0; font-size: 9.1pt; line-height: 11.5pt; padding-top: 1.6mm; border-top: 0.35mm solid var(--ink); }
+
+/* ================= STRONA 8: pytania, co mozesz zrobic, drobny druk ================= */
+.p8 .qs { border: 0.45mm dashed var(--ink); padding: 1.6mm 2.6mm 1.6mm; position: relative; }
+.p8 .qs h2 { font-size: 17pt; line-height: 17.6pt; margin: 0 0 1.2mm; padding-top: 0; }
+.p8 .qi { font-size: 9pt; line-height: 11pt; margin: 0 0 1.3mm; }
+ol.q { list-style: none; margin: 0; padding: 0; counter-reset: q; column-count: 2; column-gap: 4mm; }
+ol.q > li { counter-increment: q; position: relative; padding-left: 4.6mm; font-size: 9pt; line-height: 10.9pt; margin-bottom: 1.1mm; break-inside: avoid; text-wrap: pretty; }
+ol.q > li::before {
+  content: counter(q); position: absolute; left: 0; top: 0.2mm;
+  width: 3.6mm; height: 3.6mm; background: var(--brick); color: #fff;
+  font-family: 'Archivo Black', sans-serif; font-size: 6.8pt; line-height: 3.6mm; text-align: center;
 }
-.p8 .fine p { margin: 0 0 1.2mm; text-wrap: pretty; }
+.p8 h3.cmz { margin: 1.5mm 0 0.7mm; font-size: 10.5pt; }
+.p8 ul.cmz > li { font-size: 9pt; line-height: 11pt; margin-bottom: 0.5mm; }
+.p8 .fine {
+  margin-top: auto; border-top: 0.6mm solid var(--ink); padding-top: 1.4mm;
+  font-size: 8pt; line-height: 9.3pt; display: flex; gap: 3mm;
+}
+.p8 .fine p { margin: 0 0 0.9mm; text-wrap: pretty; }
+.p8 .fine p:last-child { margin-bottom: 0; }
 .p8 .fine .qr {
-  flex: none; width: 21mm; height: 21mm; border: 0.35mm dashed var(--ink);
+  flex: none; width: 19mm; height: 19mm; border: 0.35mm dashed var(--ink);
   display: flex; align-items: center; justify-content: center; text-align: center;
   font-family: 'Archivo Black', sans-serif; font-size: 6.5pt; line-height: 7.5pt; text-transform: uppercase;
   padding: 1mm;

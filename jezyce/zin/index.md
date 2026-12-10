@@ -14,31 +14,31 @@ Ośmiostronicowy zin A5 mieszkańców o Jeżycach i Poznaniu. Stan faktów na 10
 
 | Plik | Do czego | Format | Rozmiar |
 |---|---|---|---|
-| [zin-jezyce-czytanie.pdf](zin-jezyce-czytanie.pdf) | czytanie na ekranie, wysyłka mailem | 8 stron A5 po kolei | ok. 4,0 MB |
-| [zin-jezyce-druk-A4.pdf](zin-jezyce-druk-A4.pdf) | druk w domu albo w punkcie ksero, złożenie w zeszyt A5 | 4 strony A4 w poziomie (impozycja) | ok. 4,0 MB |
+| [zin-jezyce-czytanie.pdf](zin-jezyce-czytanie.pdf) | czytanie na ekranie, wysyłka mailem | 8 stron A5 po kolei | ok. 2,4 MB |
+| [zin-jezyce-druk-A4.pdf](zin-jezyce-druk-A4.pdf) | druk w domu albo w punkcie ksero, złożenie w zeszyt A5 | 4 strony A4 w poziomie (impozycja) | ok. 2,4 MB |
 
 Druk: dwustronnie, skala 100%, obrót po krótkiej krawędzi, dwie kartki A4 złożone na pół i włożone jedna w drugą. Szczegóły i próba na jednej kartce: [instrukcja druku](INSTRUKCJA-DRUKU.md).
 
 ## Co jest w środku
 
 1. Okładka.
-2. Po co ten zin. Jak czytać przypisy.
-3. Jeżyce w skrócie. Za co kochamy i co się udało.
-4. Dąbrowskiego: za głośno w dzień i w nocy (pomiar ZDM z 05.2026 na odcinku Żeromskiego-Polna: 70,1 dB w dzień przy normie 68 dB, 63,9 dB w nocy przy normie 60 dB). Co trzeba zrobić.
-5. Jak tu przejść, przejechać, odpocząć: tunel do Sołacza i przejście pod linią 351, chodniki i łącznik Dąbrowskiego 87-Barańczaka, rower i drzewa.
-6. Obiecane. A jak jest? Tabela obietnic i stanu na 10.12.2026.
-7. Poznań: zadania na 2027. Co wychodzi dobrze.
-8. Co możesz zrobić: kontakty do Rady Osiedla Jeżyce, ZDM, ZTM, Poznań Kontakt, PBO. Źródła w skrócie, zdjęcia, fonty, licencja.
+2. Po co ten zin. Za co kochamy i co się udało.
+3. Ludzie, którzy działają dla Jeżyc: skład Rady Osiedla Jeżyce i radni Rady Miasta z okręgu I (według BIP), organizacje i sąsiedzi. Co się dzieje na Jeżycach: wydarzenia od grudnia 2026 do lutego 2027.
+4. Dąbrowskiego: za głośno w dzień i w nocy (pomiar ZDM z 05.2026 na odcinku Żeromskiego-Polna: 70,1 dB w dzień przy normie 68 dB, 63,9 dB w nocy przy normie 60 dB). Obiecane. A jak jest? Tabela obietnic i stanu na 10.12.2026.
+5. Jak tu przejść, przejechać, odpocząć: tunel do Sołacza i przejście pod linią 351, chodnik i łącznik Dąbrowskiego 87-Barańczaka, Rynek Jeżycki.
+6. Rada Osiedla: zadań dużo, pieniędzy mało. Miasto nazywa osiedla jednostkami reprezentującymi potrzeby mieszkańców. Rada Osiedla Jeżyce ma średnio ok. 676 tys. zł rocznie (ok. 33 zł na mieszkańca) i nie ma osobowości prawnej, a radni pracują społecznie, po godzinach. Głosuj na radnych z dzielnicy: frekwencja w okręgu I i w wyborach do Rady Osiedla.
+7. Bez projektów, bez partnerstwa: chronologia inwestycji dewelopera na Dąbrowskiego i dzierżawy łącznika Barańczaka-Dąbrowskiego w relacji z Radą Osiedla.
+8. Zapytaj Prezydenta: 12 pytań do wycięcia (torowisko, hałas, koordynator, przejście pod linią 351, projekty deweloperów, pieniądze dla osiedli). Co jeszcze możesz zrobić. Źródła w skrócie, zdjęcia, fonty, licencja.
 
 ## Pliki
 
 - [`zrodla.md`](zrodla.md): pełna lista źródeł z adresami i datą dostępu, pogrupowana tematycznie, z numerami stron zinu.
 - [`INSTRUKCJA-DRUKU.md`](INSTRUKCJA-DRUKU.md): układ arkuszy, druk dwustronny, składanie.
-- [`ZDJECIA-LICENCJE.md`](ZDJECIA-LICENCJE.md): autor, licencja, link i zmiany redakcji dla każdego z 8 zdjęć.
+- [`ZDJECIA-LICENCJE.md`](ZDJECIA-LICENCJE.md): autor, licencja, link i zmiany redakcji dla każdego z 6 zdjęć.
 - `sklad/`: źródło składu, z którego powstały oba PDF-y.
     - [`sklad/zin.html`](sklad/zin.html) i [`sklad/zin.css`](sklad/zin.css): 8 stron A5 w HTML i CSS.
     - [`sklad/zin-druk-A4.html`](sklad/zin-druk-A4.html): impozycja na A4, generowana z `zin.html` skryptem [`sklad/build_druk.py`](sklad/build_druk.py). Kolejność arkuszy: [8|1], [2|7], [6|3], [4|5].
-    - `sklad/img/`: 8 zdjęć po obróbce (kadr, zmniejszenie, zamazanie tablic i numeru telefonu, bez metadanych).
+    - `sklad/img/`: 6 zdjęć po obróbce (kadr, zmniejszenie, zamazanie tablic i numeru telefonu, bez metadanych).
     - `sklad/fonts/`: Archivo Black i Source Serif 4 (instancje statyczne, rozmiar optyczny 12), SIL Open Font License 1.1, teksty licencji w `OFL.txt` w katalogach fontów, pochodzenie plików w [`ZRODLA-FONTOW.txt`](sklad/fonts/ZRODLA-FONTOW.txt).
 
 ## Jak przebudować PDF-y
@@ -62,7 +62,8 @@ Kontrola po przebudowie: `pdfinfo` (8 stron A5 i 4 strony A4), `pdffonts` (tylko
 - s. 2: adres e-mail redakcji.
 - s. 8: link i kod QR do pełnej listy źródeł. Adres tej listy na stronie repo: https://swistaczek.github.io/poznan/jezyce/zin/zrodla/
 - s. 8: pola "Druk" i "Nakład".
-- `zrodla.md`, pozycje z dopiskiem do uzupełnienia albo do potwierdzenia: dokładny adres pliku uchwały [MPZP A1 2024] i [Zał. 1 Raport 2025] oraz kwota [ROJ 2024] w BIP `[do weryfikacji]`.
+- `zrodla.md`: dokładny adres pliku uchwały [MPZP A1 2024] w BIP.
+- s. 3: terminy wydarzeń sprawdzić tuż przed drukiem, bo mogą się zmienić.
 
 ## Licencja
 
@@ -70,7 +71,7 @@ Tekst i układ zinu: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.
 
 ## Dane osobowe
 
-Odpowiedzi instytucji na pisma mieszkańców ("pismo do mieszkańca") są cytowane tylko sygnaturą i datą, bez danych wnioskodawcy. Na zdjęciach zamazane są tablice rejestracyjne i numer telefonu z banera. Kontakty w zinie to wyłącznie publiczne skrzynki i linie instytucji.
+Odpowiedzi instytucji na pisma mieszkańców ("pismo do mieszkańca") są cytowane tylko sygnaturą i datą, bez danych wnioskodawcy. Na zdjęciach zamazane są tablice rejestracyjne i numer telefonu z banera. Kontakty w zinie to wyłącznie publiczne skrzynki i linie instytucji. Z imienia i nazwiska wymieniamy osoby pełniące funkcje publiczne (radni i członkowie Zarządu Osiedla Jeżyce, radni Rady Miasta, według BIP), autorów zdjęć i publikacji oraz postacie historyczne.
 
 ## Powiązane sprawy w repo
 
