@@ -7,6 +7,7 @@ Raporty zmian istotnych dla obywatelskiej kontroli miasta, filtrowane przez akty
 - [2026-11-04](2026/11/2026-11-04.md)
 - [2026-11-03](2026/11/2026-11-03.md)
 - [2026-11-02](2026/11/2026-11-02.md) — raport częściowy, zakończony 4.11; trzy odpowiedzi BIP i uzupełnienia historyczne.
+- [2026-11-01](2026/11/2026-11-01.md) — Poligonowa, dokumentacja węzłów, oświata; częściowy, zamknięty4.11.
 - [2026-10-31](2026/10/2026-10-31.md) — częściowy; dostarczony 4.11.
 - [2026-10-30](2026/10/2026-10-30.md) — Naramowicka, dodatki oświatowe, konsultacje MPZP i interpelacje; częściowy.
 - [2026-10-29](2026/10/2026-10-29.md) — XLI: szpitale, PMK, regulacje; odpowiedzi BIP i kontrola urzędu.
