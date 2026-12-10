@@ -23,7 +23,8 @@ Mapa kompetencji organów właściwych dla spraw poznańskich: samorząd, admini
 
 - [`sekretarz-tamm.md`](./sekretarz-tamm.md) — Sekretarz Miasta; wspólna obsługa cyberbezpieczeństwa i nadzór nad informatyką/zamówieniami
 
-- [`prezydent-jaskowiak.md`](./prezydent-jaskowiak.md) — analiza biograficzna, polityczna i zarządcza Jacka Jaśkowiaka (kadencje 2014–, PO/KO); doktryna urbanistyczna (Projekt Centrum), konflikty z władzą centralną, profil decyzyjny
+- [`prezydent-jaskowiak-biogram.md`](./prezydent-jaskowiak-biogram.md) - Jacek Jaśkowiak, biogram zweryfikowany (10.12.2026): książka "Dżej Dżej" (2017), droga zawodowa i polityczna 2010-2026, sport i boks, rower, wypowiedzi i kontrowersje ze źródłami, decyzje o hałasie (Tor Poznań, Ławica) i działania miasta wobec hałasu tramwajów, uwagi o jakości źródeł
+- [`prezydent-jaskowiak.md`](./prezydent-jaskowiak.md) - esej wstępny LLM (04.05.2026), część niezweryfikowana: doktryna urbanistyczna (Projekt Centrum), konflikty z władzą centralną, profil decyzyjny; bieżące aktualizacje zarządzeń na końcu pliku
 - [`wiceprezydent-golek.md`](./wiceprezydent-golek.md) — Marcin Gołek, Pierwszy Zastępca Prezydenta od 1 sierpnia (rewitalizacja, zarządzanie kryzysowe, mieszkalnictwo, sport); wcześniej 7 lat wiceprezes PIM (Stary Rynek, tramwaj Naramowice, Mosty Berdychowskie); kazus MBA Collegium Humanum, kominy płacowe
 - [`derech-bartosz.md`](./derech-bartosz.md) — Bartosz Derech, III zastępca Prezydenta od 1 lipca 2026; odpowiedzialność za BMIR, ZDM, ZTM, ZRD, oświatę i właścicielski nadzór ZTM nad MPK
 
