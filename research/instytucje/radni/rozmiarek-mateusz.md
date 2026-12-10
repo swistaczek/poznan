@@ -5,7 +5,7 @@ tier: 1
 frakcja: PiS
 okreg: 2
 ocena: odmienne priorytety w transporcie / wspólny grunt zdrowie publiczne UDIP efektywnosc
-updated: 2026-09-23
+updated: 2026-11-04
 source_operacyjny: ../12-rada-miasta-radni/04-profile-neutralni-przeciwnicy.md
 source_dialog: ../13-radni-dialog/02-portret-rozmiarek.md
 ---
@@ -136,7 +136,11 @@ Młodsze pokolenie decydentów RM. Stopień naukowy: dr hab. `[do wer.: zakres h
 
 ## Aktualizacje
 
+- **2026-11-02 — rezygnacja z członkostwa w PiS.** Wspólne pismo Strzeleckiej, Rozmiarka i Szynkowskiej vel Sęk z2.11 deklaruje rezygnację z PiS. Publikacja3.11, dostęp4.11. Brak potwierdzenia formalnej zmiany nazwy/składu klubu RMP; nie zmieniać automatycznie przypisania klubowego. [źródło](https://www.facebook.com/strzeleckaklaudia/posts/pfbid0LrwSQoFXZSboEjxZj5nXGcir2hcuuMbJQkmXzftYTrUpmF7vU3t3bcEUBcMKKupjl) · [raport](../../monitoring-poznan/2026/11/2026-11-04.md)
+
 ### Interpelacje BIP
+
+- **2026-10-25 — RM-VI.0003.359.2026.** Zgłasza pozostawione stare oznakowanie i omijanie progów wyspowych przez miejsca parkingowe na Kutrzeby. Żąda kontroli, uporządkowania oznakowania/przejść i skutecznego uspokojenia ruchu z terminem działań. To twierdzenia/wnioski autora, bez odpowiedzi i decyzji Miasta. Pismo/wpływ 25.10; odczyt 29.10, publikacja nieustalona. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082E6E) · [raport](../../monitoring-poznan/2026/10/2026-10-29.md) <!-- bip-interpelacja:NT00082E6E -->
 
 - **2026-09-10 — RM-VI.0003.310.2026.** Odpowiedź z 21.09: Gabinet Prezydenta nie wydawał w latach 2024–2026 zgód na logo miasta na alkoholu; organizatora wezwano do zaprzestania używania etykiety na alkoholu i zapowiedziano regularne przeglądy marki. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-wykorzystywania-logotypu-miasta-poznania-na-butelkach-z-alkoholem-sprzedawanych-podczas-betlejem-poznanskiego-20,NT00081EB2/) · [raport](../../monitoring-poznan/2026/09/2026-09-23.md) <!-- bip-interpelacja:NT00081EB2 -->
 - **2026-07-27 — RM-VI.0003.257.2026.** Pytania o analizy, finansowanie i uzgodnienia przejścia pieszo-rowerowego Poleska–św. Wawrzyńca pod liniami 351/354. PKP PLK włączyła projekt przejścia 29 maja do umowy z BBF na dokumentację PWK; projekt uzgodni z Miastem. ZDM nie ma środków realizacyjnych, koszt i kształt są nierozstrzygnięte. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-mozliwosci-realizacji-dodatkowego-przejscia-pieszo-rowerowego-pod-linia-kolejowa-w-rejonie-ul-sw-wawrzynca,NT00080DBE/) · [raport](../../monitoring-poznan/2026/08/2026-08-22.md) <!-- bip-interpelacja:NT00080DBE -->
