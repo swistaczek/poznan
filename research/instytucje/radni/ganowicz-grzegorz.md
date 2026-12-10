@@ -5,7 +5,7 @@ tier: 2
 frakcja: KO
 okreg: do weryfikacji
 ocena: inne priorytety — stabilnosc eskalacja instytucjonalna
-updated: 2026-08-22
+updated: 2026-11-04
 source_operacyjny: ../12-rada-miasta-radni/04-profile-neutralni-przeciwnicy.md
 source_dialog: ../wyniki-14-radni-tier2-portrety.md
 ---
@@ -103,9 +103,13 @@ Kotwica proceduralna: myśli kategoriami stabilności ustrojowej i ciągłości 
 
 ## Aktualizacje
 
+- **2026-11-03 — inauguracja VII MRM.** RMP zapowiada na5.11,16:00 otwarcie przez Ganowicza sesji VII Młodzieżowej Rady Miasta i odebranie ślubowania. Następnie wybory przewodniczącego, zastępców, sekretarza i komisji rewizyjnej. Publikacja3.11, dostęp4.11; brak wyników. [źródło](https://www.poznan.pl/mim/rm/news,10522/vii-kadencja-mlodziezowej-rady-miasta-w-czwartek-rozpocznie-dzialalnosc,289664.html) · [raport](../../monitoring-poznan/2026/11/2026-11-04.md)
+- **2026-10-22 — Rada Posnanii.** Zarządzenie 757/2026/P powołuje go do siedmioosobowej Rady Wydawnictwa Miejskiego Posnania do 30.09.2033, na okres powołania dyrektora. Dokument i wejście w życie 22.10; publikacja nieustalona, odczyt aktu 26.10. Brak informacji o wynagrodzeniu. [BIP](https://bip.poznan.pl/bip/zarzadzenia-prezydenta/757-2026-p,NT001BE656/) · [raport](../../monitoring-poznan/2026/10/2026-10-26.md)
+- **2026-10-16 — XLI sesja 27.10,09:00; uzupełnienie historyczne 20.10.** Opublikowany porządek obejmuje m. in. PU 276–280,281,252/255,261/262 i 259. Dokument 16.10, publikacja 16.10,16:01; PDF odczytanyOCR 20.10. To etap skierowania pod obrady, bez podjętych uchwał. [BIP](https://bip.poznan.pl/bip/sesje/xli,100057/) · [raport](../../monitoring-poznan/2026/10/2026-10-20.md).
+
 - **2026-07-07 — pilotaż dostępu do sesji.** Ganowicz wyjaśnił zasady przygotowane przez UMP ze służbami: publiczność podaje dane i okazuje dokument, otrzymuje jednorazowy identyfikator, zajmuje wydzielony sektor i zgłasza chęć zabrania głosu przez BRM. Wskazał Prezydenta jako zarządcę określającego instrukcje bezpieczeństwa; potrzebna jest ocena podstawy prawnej i proporcjonalności. [RMP](https://www.poznan.pl/mim/brm/news,10522/xxxviii-sesja-rady-miasta,282155.html) · [raport](../../monitoring-poznan/2026/08/2026-08-22.md)
 
 ### Interpelacje BIP
 
-- **2026-08-17 — RM-VI.0003.288.2026.** Dwudziestu radnych pyta o harmonogramy i finansowanie północnego układu drogowego. Odpowiedź Derecha z 30.10: etapy II–III dokumentacji węzła Suchy Las/Nowej Szymanowskiego przedłużono do 31.12.2027; budowa wymaga odrębnego finansowania. Pięć innych węzłów ma środki WPF 2026–2029. Nowa/stara Obornicka bez harmonogramu i środków; pozyskać aneks i aktualne zestawienie zadań. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT000819EA) · [raport](../../monitoring-poznan/2026/10/2026-10-31.md) <!-- bip-interpelacja:NT000819EA -->
+- **2026-08-17 — RM-VI.0003.288.2026.** Dwudziestu radnych pyta o harmonogramy, finansowanie i zabezpieczenia dla północnego układu drogowego. Pismo z 28.08 odroczyło odpowiedź ze względu na zakres sprawy. Odpowiedź Derecha z 30.10: termin etapów II i III dokumentacji węzła Poznań Suchy Las/Nowej Szymanowskiego przedłużono do 31.12.2027; budowa wymaga odrębnego finansowania. Obornicka/Nowa Obornicka i Nowa Kurpińskiego bez środków i harmonogramu; pięć miejskich węzłów ma finansowanie w WPF 2026-2029 i Funduszu Spójności. Nowa Szymanowskiego: wniosek budżetowy po projekcie. Koncepcja przejazdu Umultowska kosztowała 147 600 zł; według pisma brak odpowiedzi PKP na pytania z 17.03 i 17.09. Do pozyskania: aneks i aktualne zestawienie zadań. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT000819EA) · raporty: [4.09](../../monitoring-poznan/2026/09/2026-09-04.md), [31.10](../../monitoring-poznan/2026/10/2026-10-31.md), [3.11](../../monitoring-poznan/2026/11/2026-11-03.md) <!-- bip-interpelacja:NT000819EA -->
 - **2026-06-30 — RM-VI.0003.231.2026.** Szesnastu radnych pyta o Obornicką, Nową Obornicką, Nową Szymanowskiego, Kurpińskiego, grunty, terminy i finansowanie. Pełna odpowiedź z 4 sierpnia potwierdza strategiczne korytarze, lecz brak harmonogramu i środków realizacyjnych; inwestor wystąpił o aneks, a przygotowanie węzła wydłużają projekt i decyzja środowiskowa. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-rozwoju-ukladu-drogowego-polnocnej-czesci-poznania,NT000808F2/) · [raport](../../monitoring-poznan/2026/08/2026-08-22.md) <!-- bip-interpelacja:NT000808F2 -->
