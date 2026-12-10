@@ -9,7 +9,7 @@ updated: 2026-12-10
 
 Prezydent Miasta Poznania od grudnia 2014 r. (3. kadencja, do 2029). Karta zastępuje część biograficzną eseju [`prezydent-jaskowiak.md`](./prezydent-jaskowiak.md) (04.05.2026, część niezweryfikowana). Zakres: rola publiczna i to, co sam opublikował w wywiadzie-rzece i mediach. Stan 10.12.2026, dostęp do źródeł 10.12.2026.
 
-Oznaczenia: [3+] / [2] / [1] = liczba niezależnych źródeł; [KS] = jego słowa w książce "Dżej Dżej" (autoryzowane, ale jedno źródło); [O] = opinia, nie fakt; [do weryfikacji] = sprzeczne lub słabe źródło.
+Oznaczenia: [3+] / [2] / [1] = liczba niezależnych źródeł; [KS] = jego słowa w książce "Dżej Dżej" (autoryzowane, ale jedno źródło; przedruki fragmentów w Miastopoznaj, natemat, OKO.press nie są niezależnym potwierdzeniem); [O] = opinia, nie fakt; [do weryfikacji] = sprzeczne lub słabe źródło.
 
 ## Książka "Dżej Dżej"
 
@@ -24,17 +24,17 @@ Oznaczenia: [3+] / [2] / [1] = liczba niezależnych źródeł; [KS] = jego słow
 | Fakt | Treść | Źródła |
 |---|---|---|
 | Urodzenie | 10.03.1964, Poznań | [3+] [UMP](https://www.poznan.pl/mim/prezydent/-,p,7785.html), [Wikipedia](https://pl.wikipedia.org/wiki/Jacek_Ja%C5%9Bkowiak), [Forsal 22.04.2024](https://forsal.pl/kraj/polityka/artykuly/9493322,wybory-w-poznaniu-kim-jest-jacek-jaskowiak-sylwetka.html) |
-| Dzieciństwo | Dębiec, blok kolejowy; o sobie: "chłopaszek z Dębca, półsierota", który "powinien skończyć w fabryce Cegielskiego jako spawacz czy ślusarz" (s. 139) | [2] [KS], Miastopoznaj |
-| Ojciec | kolejarz, zginął w 1968 r. w wypadku przy pracy (porażenie prądem na podstacji trakcyjnej); JJ miał ok. 4 lata, część źródeł podaje 6 [do weryfikacji] | [3+] PDF s. 95, Miastopoznaj, Wikipedia |
+| Dzieciństwo | Dębiec, blok kolejowy; o sobie: "chłopaszek z Dębca, półsierota", który "powinien skończyć w fabryce Cegielskiego jako spawacz czy ślusarz" (s. 139) | [1] Wikipedia PL (Dębiec); cytat [KS] |
+| Ojciec | kolejarz, zginął w 1968 r. w wypadku przy pracy (porażenie prądem na podstacji trakcyjnej); JJ miał ok. 4 lata, część źródeł podaje 6 [do weryfikacji] | [2] Wikipedia PL (wypadek przy pracy), Radio ESKA; szczegóły [KS] s. 95 |
 | Reakcja na śmierć ojca | jego słowa: "Wpadłem w takie otępienie, przestałem się odzywać. Próbowali mnie prądem budzić - pamiętam elektrody i wstrząsy." | [KS] s. 95, [PDF wydawcy](https://wydawnictwopoznanskie.pl/wp-content/uploads/sites/4/2024/10/Dzej-dzej.-Rozmowy-z-Jackiem-Jaskowiakiem.pdf) |
 | Ojciec a kryzys 2024 | po wybuchu kamienicy przy Kraszewskiego (09.2024, zginęło 2 strażaków) mówił, że byli w wieku jego ojca w chwili wypadku | [1] [Radio ESKA](https://poznan.eska.pl/jacek-jaskowiak-utozsamia-sie-z-rodzinami-ofiar-wybuchu-w-kamienicy-w-mlodosci-przezyl-tragedie-rodzinna-aa-a9Bc-49Dv-ouzQ.html) |
-| Religia | ministrant w kościele św. Trójcy na Dębcu; "widziałem się w zakonie jezuitów"; dziś deklaruje ateizm | [3+] Wikipedia, Miastopoznaj, natemat |
+| Religia | ministrant w kościele św. Trójcy na Dębcu; "widziałem się w zakonie jezuitów"; dziś deklaruje ateizm | [2] Wikipedia PL/EN, natemat (ateizm); jezuici [KS] |
 | Wykształcenie | technikum [1]; Wydział Prawa i Administracji UAM; podyplomowo rachunkowość, finanse, podatki; stypendium GFPS, Uniwersytet w Bielefeld (1988). MBA i Politechnika Poznańska: brak źródła | [3+] UMP, Wikipedia, Forsal |
 | Za studiów | członek Związku Młodzieży Wiejskiej | [2] Wikipedia PL/EN |
-| Kulczyk Tradex | ok. 1990, jako 26-latek dyrektor handlowy u Jana Kulczyka (import VW/Audi). O sobie: "dwudziestosześcioletni gówniarz" mianowany dyrektorem; akcje, które zyskały 1800% ("jak Forrest Gump") | [3+] UMP, Wikipedia, [KS] s. 139 |
-| Lata 90. jego słowami | "szybkie pieniądze, szybkie samochody, szybkie kobiety"; o pracy negocjatora: "Kluczowe znaczenie dla mnie miało to, czy ktoś mi dobrze płaci" | [2] [KS] za [natemat 23.10.2017](https://natemat.pl/220293,dzej-dzej-siedem-mocnych-fragmentow-z-nowej-ksiazki-o-jacku-jaskowiaku-prezydencie-poznania), Miastopoznaj |
+| Kulczyk Tradex | ok. 1990, jako 26-latek dyrektor handlowy u Jana Kulczyka (import VW/Audi). O sobie: "dwudziestosześcioletni gówniarz" mianowany dyrektorem; akcje, które zyskały 1800% ("jak Forrest Gump") | [2] UMP, Wikipedia; cytaty [KS] s. 139 |
+| Negocjator w latach 90. | o sobie przed polityką: "To, że potrafiłem manipulować ludźmi. Nieodłączny element negocjacji, a ja się do tego wynajmowałem"; "Kluczowe znaczenie dla mnie miało to, czy ktoś mi dobrze płaci". Utożsamiał się z piosenką Kaczmarskiego "Konfesjonał" (wers o "szybkich samochodach, szybkich pieniądzach, szybkich kobietach" to tekst piosenki, nie jego słowa) | [KS] za [Miastopoznaj 11.10.2017](https://www.miastopoznaj.pl/polityka/6304-mocne-fragmenty-ksiazki-o-jacku-jaskowiaku-widzialem-sie-w-zakonie-jezuitow) |
 | Własna firma | 1997-2014 doradztwo i obsługa księgowa zagranicznych przedsiębiorców; od 2007 prezes "Jaśkowiak" Sp. z o.o. | [3+] UMP, Forsal, Wikipedia |
-| Jacek Kaczmarski | poznał go w 1997, był jego menedżerem i przyjacielem. Odwożąc barda do Torunia dowiedział się, ile zarabia na płytach: "Nie mogłem uwierzyć, że wielki Kaczmarski dostaje za swoje płyty grosze." Kaczmarski napisał mu wiersz na 40. urodziny (s. 16). Po śmierci barda prelekcje o nim w szkołach | [3+] Wikipedia, UMP, Miastopoznaj, [KS] |
+| Jacek Kaczmarski | poznał go w 1997, był jego menedżerem i przyjacielem. Odwożąc barda do Torunia dowiedział się, ile zarabia na płytach: "Nie mogłem uwierzyć, że wielki Kaczmarski dostaje za swoje płyty grosze." Kaczmarski napisał mu wiersz na 40. urodziny (s. 16). Po śmierci barda prelekcje o nim w szkołach | [3+] Wikipedia, UMP, TVN24 2018 (menedżer, przyjaciel); anegdota i cytaty [KS] |
 | Wykładowca | od 26.03.2019 zajęcia z zarządzania miastem w Collegium Da Vinci (po angielsku) | [2] CDV, Wikipedia |
 | Języki | niemiecki biegle, angielski dobrze | [1] UMP |
 | Społecznie | wsparcie klubu kolarskiego niewidomych "Razem", pilot tandemu | [1] UMP |
@@ -57,7 +57,7 @@ Oznaczenia: [3+] / [2] / [1] = liczba niezależnych źródeł; [KS] = jego słow
 
 - Narciarstwo biegowe od 2002: ponad 50 maratonów, ukończony cykl Worldloppet ("trzykrotny Worldloppet Master" wg skipol.pl, "38. osoba na świecie z całym cyklem" w innych notatkach [do weryfikacji]); członek komisji FIS ds. Pucharu Świata; współorganizator PŚ w Szklarskiej Porębie 2012 i 2014 ([skipol 2.12.2014](https://skipol.pl/kocham_biegowki_news/artykul/8065-narciarz-biegowy-prezydentem-poznania)). [3+]
 - Wioślarstwo (KW 04), judo, boks, biegi długodystansowe [2] Wikipedia, TVN24 2018. Codziennie 200 pompek ("po pięćdziesiąt w czterech seriach"), morsuje: "Jestem uzależniony od sportu" (s. 16) [KS].
-- Boks charytatywny: 15.11.2015 gala Biznes Boxing Polska vs Dariusz Michalczewski, 3x3 min, przegrana na punkty, cel: kardiochirurgia dziecięca; "Czuję te ciosy, ale to piękny ból" ([TVN24](https://tvn24.pl/poznan/michalczewski-pobil-prezydenta-poznania-ra594669-ls3318065)). Walki z Przemysławem Saletą (opis wydawcy, s. 16) i Mateuszem Masternakiem ([MTP](https://www.mtp.pl/pl/aktualnosci/prezydent-poznania-bedzie-walczyl-na-targach), rok [do weryfikacji]). Zebrane kwoty: Saleta ok. 240 tys. zł, Michalczewski ok. 110 tys. zł [1] wPoznaniu 17.06.2025.
+- Boks charytatywny: 15.11.2015 gala Biznes Boxing Polska vs Dariusz Michalczewski, 3x3 min, przegrana na punkty, cel: kardiochirurgia dziecięca; "Czuję te ciosy, ale to piękny ból" ([TVN24](https://tvn24.pl/poznan/michalczewski-pobil-prezydenta-poznania-ra594669-ls3318065)). Walki z Przemysławem Saletą (opis wydawcy i s. 16 [KS], wzmianka TVN24 2018) i Mateuszem Masternakiem ([MTP](https://www.mtp.pl/pl/aktualnosci/prezydent-poznania-bedzie-walczyl-na-targach), rok [do weryfikacji]). Zebrane kwoty: Saleta ok. 240 tys. zł, Michalczewski ok. 110 tys. zł [1] wPoznaniu 17.06.2025.
 - Z książki (za OKO.press): "Potrzebuję tego boksu, tych sparingów, tego wysiłku, ciosów i bólu, żeby zejść na ziemię"; "Przegrany polityk jest jak przegrany bokser - nikt go już nie potrzebuje" ([OKO.press 20.11.2019](https://oko.press/jaskowiak-startuje-przeciwko-kidawie-blonskiej-duda-osmiesza-nam-kraj-20-cytatow)).
 - 06.2020 sparing z Arturem Szpilką, nokdaun: "lekcja pokory" ([Polsat News](https://www.polsatnews.pl/wiadomosc/2020-06-15/szpilka-powalil-na-ziemie-prezydenta-miasta-dla-mnie-to-lekcja-pokory-wideo/)).
 - 10.2022 o ministrze Czarnku: "Na ringu urwałbym ministrowi Czarnkowi głowę" ([Polsat News](https://www.polsatnews.pl/wiadomosc/2022-10-04/jacek-jaskowiak-na-ringu-urwalbym-czarnkowi-glowe-on-jest-utyty/)).
@@ -106,7 +106,8 @@ Oznaczenia: [3+] / [2] / [1] = liczba niezależnych źródeł; [KS] = jego słow
 ## Uwagi o jakości źródeł
 
 - [`prezydent-jaskowiak.md`](./prezydent-jaskowiak.md) (04.05.2026) to esej wygenerowany przez LLM; oceny i część faktów niezweryfikowane. Rozbieżności: nazwisko liderki Stowarzyszenia Plac Wolności (RMF24 02.2026: Anna Sokolnicka-Elzanowska); przypis 3 eseju to inna książka ("Miejskie strachy"), nie biografia; "serwisy Radia Poznań w tramwajach" i data walki z Masternakiem niepotwierdzone.
-- Cytaty o latach 90. typu "biznes to gra drapieżników", "żołnierz do wynajęcia", "potrafiłem manipulować ludźmi" krążą z komentarza czytelnika pod audycją Radia Poznań, nie z tekstu redakcyjnego; Miastopoznaj tylko streszcza, że przyznaje się do manipulowania ludźmi. Przed użyciem sprawdzić w książce.
+- Potwierdzone w przedruku Miastopoznaj (11.10.2017): "To, że potrafiłem manipulować ludźmi" i "Kluczowe znaczenie dla mnie miało to, czy ktoś mi dobrze płaci". Niepotwierdzone, tylko w komentarzu czytelnika pod audycją Radia Poznań: "biznes to gra drapieżników", "żołnierz do wynajęcia", "woda sodowa uderzyła mi do głowy"; przed użyciem sprawdzić w książce.
+- "Szybkie samochody, szybkie pieniądze, szybkie kobiety" bywa podawane jako jego autocharakterystyka lat 90.; w przedruku Miastopoznaj to wers piosenki Kaczmarskiego "Konfesjonał", z którą się utożsamiał.
 - Niepotwierdzone, nie używać: hasło "Wszystko albo nic", przezwisko "Betonowy Jacek".
 - Pełnego tekstu książki nie czytano; fakty [KS] z fragmentu wydawcy i przedruków (Miastopoznaj, natemat, Poznań Spoza Kamery, OKO.press). Wywiady "Wyborczej" (paywall) tylko w omówieniach.
 - Karta celowo pomija życie rodzinne i prywatne.
