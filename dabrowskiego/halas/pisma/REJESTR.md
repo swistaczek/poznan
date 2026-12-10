@@ -35,3 +35,9 @@ Pisma do 20.10.2026 i odpowiedź ZTM z 28.10.2026: PR #57 i #66 (niezmergowane).
 | 2026-11-09 | przychodzące | UMP, Z-ca Prezydenta B. Derech, **Or-V.152.1.743.2026** | Część o hałasie: SMH Poznania "zostanie ukończona do 30 czerwca 2027 r.", obejmie odcinek "zarówno w zakresie hałasu drogowego, jak i tramwajowego"; KSr: uzupełnienie z 14.08 "nie wpłynęło", pismo KSr z 17.09 z prośbą o ponowne przesłanie. Notatka: [`../../audyt-odcinka/odpowiedzi/2026-11-06_ump-or-v-152-1-743-2026.md`](../../audyt-odcinka/odpowiedzi/2026-11-06_ump-or-v-152-1-743-2026.md) | - | doreczono |
 
 Otwarte (09.11.2026): ZDM cz. I pisma z 02.10 (termin 02.11 minął bez zawiadomienia z art. 244 § 2 kpa); KSr pytania z 22.10 (ok. 23.11); Marszałek (ok. 07.12); pismo KSr z 17.09 w poczcie elektronicznej brak [do weryfikacji: poczta papierowa]; szkice niewysłane: uzupełnienie PK.249.13 (20.10), odpowiedź do Wydziału Przygotowania Inwestycji ZDM na .16 (29.10), pismo do ZTM i MPK o pomiar przed i po szlifowaniu (23.10), przypomnienie do ZTM (03.11).
+
+## Do zarejestrowania (stan 10.12.2026)
+
+| data | kierunek | adresat / nadawca | sprawa | termin odp. | status |
+|---|---|---|---|---|---|
+| 2026-08 [data do ustalenia] | przychodzące | organ do potwierdzenia; podpis: p.o. Kierownika Oddziału K. Płoszczak; sygn. do ustalenia | Strategiczna mapa hałasu a torowisko PHT4/PHT5 w rejonie ul. Dąbrowskiego: mapę hałasu drogowego dla całego Poznania opracowuje ZDM, strategiczną mapę hałasu Marszałek Woj. Wielkopolskiego (dane za 2026, kolejna aktualizacja ok. 2029); powołane rozp. MKiŚ z 1.07.2021 (zakres danych SMH) i rozp. z 16.06.2011 (pomiary zarządzającego drogą/linią tramwajową) | - | znane tylko z fotografii; organ, sygnatura i data do ustalenia z oryginału; notatka: [odpowiedzi/2026-08_strategiczna-mapa-halasu-ploszczak.md](../odpowiedzi/2026-08_strategiczna-mapa-halasu-ploszczak.md) |
