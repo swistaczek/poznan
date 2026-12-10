@@ -107,6 +107,7 @@ Strażniczka Śródmieścia. Myśli dyrektywami środowiskowymi UE, mapami akust
 
 ## Aktualizacje
 
+- **2026-10-22 — kompetencje cenowe targowisk.** Według relacji RMP21.10 radna na komisji20.10 kwestionowała przekazanie Prezydentowi ustalania opłat, wskazując utratę wpływu Rady. Komisja zaopiniowała delegację3/2/1; relacja nie przypisuje radnej konkretnego głosu. Brak uchwały i nowych stawek. [RMP](https://www.poznan.pl/mim/rm/news,10522/kto-ma-decydowac-o-stawkach-oplat-na-targowiskach,288763.html) · [raport](../../monitoring-poznan/2026/10/2026-10-22.md). Dostęp22.10.
 - **2026-10-14 — porządek KOŚiGK na 21.10.** Odpowiedzialna za treść zaproszenia opublikowanego 12:37; komisja o 14:30 opiniuje PU 254 oraz wskazane w porządku PU 276–280 (opłaty, targowiska/statut, pomniki przyrody). Tekstów 276–280 nie potwierdzono na odczytanej liście projektów. Porządek nie dowodzi poparcia ani zmiany ochrony drzew. [BIP](https://bip.poznan.pl/bip/kalsam.html?co=posiedzenie&id=99997) · [raport](../../monitoring-poznan/2026/10/2026-10-15.md)
 
 ### Interpelacje BIP
