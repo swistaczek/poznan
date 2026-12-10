@@ -6,7 +6,7 @@ frakcja: "[do weryfikacji]"
 okreg: "[do weryfikacji]"
 ocena: Wiceprzew. Komisji Zdrowia — kluczowa do narracji hałas=zdrowie publiczne
 aliases: ["Magdalena Antolczyk", "Antolczyk-Stawska Magdalena"]
-updated: 2026-10-21
+updated: 2026-10-29
 source_dialog: ../wyniki-15-radni-trzecia-droga.md
 ---
 
@@ -63,9 +63,10 @@ Antolczyk ze względu na zakres obowiązków komisji **jest zobligowana się odn
 ### Interpelacje BIP
 
 - **2026-10-21 — RM-VI.0003.357.2026.** Pyta o stan kotłów SP90, awaryjne ogrzewanie oraz priorytet i finansowanie termomodernizacji, w tym przygotowanie do programu NFOŚiGW. Wnosi o równoległe przygotowanie awaryjne i inwestycję. Bez decyzji, kwoty i terminu; opis wcześniejszych problemów jest twierdzeniem autorki. Dokument/wpływ21.10, publikacja nieustalona, odczyt25.10. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082E1E) · [raport](../../monitoring-poznan/2026/10/2026-10-25.md) <!-- bip-interpelacja:NT00082E1E -->
+
 - **2026-10-20 — RM-VI.0003.356.2026.** Wniosek o wizję lokalną i przejście Sowińskiego–Słoneczna przy SP90. Pytania o termin projektu MIR, wcześniejsze zgłoszenia/przyczyny niewyznaczenia i finansowanie z bieżących środków ZDM. Dokument i wpływ20.10; dostęp22.10, publikacja nieustalona. Bez odpowiedzi, kwoty i terminu realizacji. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082DFE) · [raport](../../monitoring-poznan/2026/10/2026-10-22.md) <!-- bip-interpelacja:NT00082DFE -->
 
-- **2026-10-08 — RM-VI.0003.343.2026.** Wspólnie z Tomaszem Stachowiakiem żąda uzupełnienia odpowiedzi z 18.09 dotyczącej Husarskiej: dokumentacji i bilansu legalnych miejsc postojowych, wskazania statusu odcinków i właściwych zarządców oraz wyników oceny drzew i planu pielęgnacji. To ponowne pytania kontrolne, nie decyzja o zmianie parkowania. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-odpowiedzi-na-interpelacje-dotyczaca-uporzadkowania-parkowania-oraz-poprawy-stanu-drzew-na-ulicy-husarskiej,NT00082B6A/) · [raport](../../monitoring-poznan/2026/10/2026-10-09.md) <!-- bip-interpelacja:NT00082B6A -->
+- **2026-10-08 — RM-VI.0003.343.2026.** Wspólnie ze Stachowiakiem żąda uzupełnienia danych o Husarskiej. Odpowiedź Derecha 26.10: wizja ZDM/MIR/osiedla ma zbadać parkowanie; ewentualne środki po stronie osiedla. Brak bilansu i gotowych wyników przeglądu drzew; bez terminu wizji/prac. Odczytano odpowiedź i 3 załączniki 29.10; publikacja nieustalona. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082B6A) · [raport](../../monitoring-poznan/2026/10/2026-10-29.md) <!-- bip-interpelacja:NT00082B6A -->
 - **2026-10-08 — RM-VI.0003.342.2026.** Odpowiedź Natalii Weremczuk z20.10: Prezydent odmówił wydłużenia terminu zabudowy miejskiej działki13/67 przy Księżycowej i zaproponował PAN rozwiązanie użytkowania wieczystego za porozumieniem; stanowisko PAN do2.11. Termin31.12.2026 dotyczy zabudowy, użytkowanie trwa do13.05.2110. Plan3U warunkowo dopuszcza sport/rekreację; brak decyzji o boisku. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082B5A) · [raport](../../monitoring-poznan/2026/10/2026-10-21.md) <!-- bip-interpelacja:NT00082B5A -->
 - **2026-10-07 — RM-VI.0003.341.2026.** Wniosek o poprawę widoczności Grunwaldzka/Junikowska. Odpowiedź Bartosza Derecha21.10: obecnie bez planu zmiany organizacji, lustro niemożliwe ze względu na skrajnię; MIR ma szukać innych rozwiązań, bez kwoty i terminu. Wpływ BIP7.10, w odpowiedzi8.10; rozbieżność nierozstrzygnięta. Publikacja nieustalona, odczyt25.10. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082B4A) · [raport](../../monitoring-poznan/2026/10/2026-10-25.md) <!-- bip-interpelacja:NT00082B4A -->
 

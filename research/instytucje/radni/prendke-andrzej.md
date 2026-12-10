@@ -5,7 +5,7 @@ tier: krotka
 frakcja: KO
 okreg: 2
 ocena: potencjal — szybkie symboliczne zwyciestwa gotowiec
-updated: 2026-10-14
+updated: 2026-10-29
 source_operacyjny: ../12-rada-miasta-radni/03-profile-sojusznicy.md
 ---
 
@@ -50,9 +50,11 @@ Prompt: [`../../prompty/14-radni-tier2-portrety.md`](../../prompty/14-radni-tier
 
 ### Interpelacje BIP
 
+- **2026-10-23 — RM-VI.0003.358.2026.** Pyta o konieczność ogrodzenia Stadionu Miejskiego i parkingu za parowozem oraz żąda analizy możliwości zmian przez operatora, w tym poprawy dojścia pieszego. To wniosek dotyczący zagospodarowania miejskiego obiektu, bez decyzji o usunięciu parkingu. Pismo/wpływ 23.10; odczyt 29.10, publikacja nieustalona. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082E5E) · [raport](../../monitoring-poznan/2026/10/2026-10-29.md) <!-- bip-interpelacja:NT00082E5E -->
+
 - **2026-10-16 — RM-VI.0003.352.2026.** Wniosek o zmianę nazwy przystanków Puszkina na Rondo Czapskiego do końca 2026, ewentualnie 1.01.2027, niezależnie od budowy Literackiej. Powołuje uchwałę RO Strzeszyn 21.09, osobno niezweryfikowaną. Dokument/wpływ 16.10, odczyt 20.10; publikacja nieustalona. Uzupełnienie historyczne. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082D2E) · [raport](../../monitoring-poznan/2026/10/2026-10-20.md) <!-- bip-interpelacja:NT00082D2E -->
 
-- **2026-10-16 — RM-VI.0003.351.2026.** Wnosi o uwagę Straży Miejskiej przy szkole na Brandstaettera rano i 14:00–16:30 oraz działania ze szkołą ograniczające blokowanie kontraruchu i zatrzymywanie aut na zakazach. Dokument/wpływ 16.10, odczyt 20.10; publikacja nieustalona. Uzupełnienie historyczne, bez potwierdzonej zmiany organizacji. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082D1E) · [raport](../../monitoring-poznan/2026/10/2026-10-20.md) <!-- bip-interpelacja:NT00082D1E -->
+- **2026-10-16 — RM-VI.0003.351.2026.** Wnosi o uwagę Straży Miejskiej przy szkole na Brandstaettera rano i 14:00-16:30 oraz działania ze szkołą ograniczające blokowanie kontraruchu i zatrzymywanie aut na zakazach. Odpowiedź Gołka z 28.10: Straż Miejska od września prowadzi doraźne kontrole, nakładała mandaty i zapowiada dalszą obserwację. Bez liczby mandatów, trwałej zmiany organizacji i terminu inwestycji. Dokument/wpływ 16.10 (odpowiedź wskazuje 19.10), odczyt 20.10 i 29.10; publikacja nieustalona. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082D1E) · raporty: [20.10](../../monitoring-poznan/2026/10/2026-10-20.md), [29.10](../../monitoring-poznan/2026/10/2026-10-29.md) <!-- bip-interpelacja:NT00082D1E -->
 
 - **2026-10-16 — RM-VI.0003.350.2026.** Wnosi o dodatkowe oświetlenie pod wiaduktem i peronów pętli Górczyn oraz informację o remoncie peronów i terminie. Dokument/wpływ 16.10, pierwszy odczyt 20.10; publikacja nieustalona. Uzupełnienie historyczne, bez decyzji i kwoty. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082D0E) · [raport](../../monitoring-poznan/2026/10/2026-10-20.md) <!-- bip-interpelacja:NT00082D0E -->
 
