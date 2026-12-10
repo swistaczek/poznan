@@ -2,7 +2,7 @@
 title: Inicjatywa — przejście pieszo-rowerowe Jeżyce ↔ Sołacz
 type: index
 domain: jezyce
-updated: 2026-05-29
+updated: 2026-12-10
 ---
 
 # Jeżyce — inicjatywa obywatelska
@@ -18,6 +18,10 @@ Przejście jest **przewidziane w MPZP „Jeżyce-Północ"** (uchwały 2024), a 
 - [**Komunikacja piesza**](komunikacja/index.md) - odcięte przejście Dąbrowskiego 87 / Kościelna-Barańczaka (Famma); ZDM-DOR.081.33.2026.14 z 09.09.2026 (aneks 5: Janickiego/Dąbrowskiego do 30.12.2026).
 - [**Rowery / mobilność**](rowery/index.md) — projekt PBO, pre-audyt własności i uzgodnień, rejestr pism.
 - [**Spotkanie z Prezydentem 10.12.2026**](../dabrowskiego/spotkania/2026-12-10_prezydent-rada-osiedla-jezyce/index.md) - pytania mieszkańca w sprawach Jeżyc (ul. Dąbrowskiego, przejście przy nr 87, skwer św. Wawrzyńca, przejście pod linią 351) z sygnaturami pism.
+
+## Zin "Głośne Jeżyce"
+
+- [**Zin "Głośne Jeżyce", grudzień 2026**](zin/index.md) - 8 stron A5 mieszkańców o Jeżycach i Poznaniu: hałas na Dąbrowskiego w liczbach, przejście do Sołacza, obietnice kontra stan, zadania na 2027, co możesz zrobić. PDF do czytania ([zin-jezyce-czytanie.pdf](zin/zin-jezyce-czytanie.pdf)) i do druku A4 ([zin-jezyce-druk-A4.pdf](zin/zin-jezyce-druk-A4.pdf)), [lista źródeł](zin/zrodla.md), [instrukcja druku](zin/INSTRUKCJA-DRUKU.md), licencje zdjęć i źródło składu.
 
 ## Materiały referencyjne
 
