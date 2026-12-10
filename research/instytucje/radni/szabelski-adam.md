@@ -89,7 +89,7 @@ Data-driven policy: wyniki z badam.poznan.pl, raporty o stanie miasta, twarde st
 
 ## Aktualizacje
 
-- **2026-10-29 — negocjacje płac oświaty 2027.** RMP 30.10 wiąże interpelację Szabelskiego z rozważaną podwyżką dodatków wicedyrektorów, szacowaną na 3 mln zł rocznie. Łączne negocjowane postulaty określono na 50 mln zł. To negocjacje, bez przyznania środków. Następny krok: projekt budżetu i wynik rozmów ze związkami. [RMP](https://www.poznan.pl/mim/rm/news,10522/finanse-i-kontrole-w-oswiacie,289496.html) · [raport](../../monitoring-poznan/2026/11/2026-11-03.md)
+- **2026-10-30 — komisja oświaty.** Relacja RMP z 30.10 z komisji oświaty 29.10 wiąże jego interpelację o dodatki wicedyrektorów z negocjacjami płacowymi na 2027 r.; koszt tego składnika oszacowano na 3 mln zł rocznie, łączne negocjowane postulaty na 50 mln zł. To negocjacje, bez decyzji o podwyżce i bez przyznania środków. Następny krok: porównać porozumienie płacowe i projekt budżetu, sprawdzić wynik rozmów ze związkami. [RMP](https://www.poznan.pl/mim/rm/news,10522/finanse-i-kontrole-w-oswiacie,289496.html) · raporty: [31.10](../../monitoring-poznan/2026/10/2026-10-31.md), [3.11](../../monitoring-poznan/2026/11/2026-11-03.md)
 - **2026-10-19 — kadry oświaty.** RMP publikuje odpowiedź UMP na pytania radnego:428,12 etatu wakatów na 1.10;201 osób z prawem do emerytury w 2027;1032 nauczycieli poniżej 30 lat. Data pierwotnej odpowiedzi i metodologia nieustalone; osoby i etaty to różne miary. [RMP](https://www.poznan.pl/mim/rm/news,1202/liczba-wakatow-w-placowkach-oswiatowych,288610.html) · [raport](../../monitoring-poznan/2026/10/2026-10-20.md).
 
 ### Interpelacje BIP
