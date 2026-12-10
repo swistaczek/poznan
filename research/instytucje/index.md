@@ -95,4 +95,7 @@ Trzy pliki krzyżujące się z `pim-siec-powiazan-kominy-placowe.md` i werdyktem
 
 - [Magdalena Pietrusik-Adamska](pietrusik-adamska-magdalena.md) — podpis uzasadnienia PU 259/2026; karta funkcji publicznej, 13.10.2026.
 
-- [Natalia Weremczuk](wiceprezydent-weremczuk.md) — II zastępczyni Prezydenta; kanoniczna ścieżka zgodna z draftem PR68, sprzedaż Towarowej3.11.
+## Uzupełnienia kart — 3.11.2026
+
+- [Maciej Nestoruk — dyrektor ZDM](dyrektor-zdm-nestoruk.md).
+- [Natalia Weremczuk — II zastępczyni Prezydenta](wiceprezydent-weremczuk.md); sprzedaż Towarowej 3.11 (zarządzenie 780/2026/P, wpis z raportu 4.11).

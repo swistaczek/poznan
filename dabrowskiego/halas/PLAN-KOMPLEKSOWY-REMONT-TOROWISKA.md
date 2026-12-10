@@ -2,12 +2,14 @@
 title: "Plan działania: kompleksowy remont torowiska ul. Dąbrowskiego"
 type: strategy
 domain: halas
-updated: 2026-09-19
+updated: 2026-10-20
 ---
 
 # Plan działania: kompleksowy remont torowiska ul. Dąbrowskiego
 
 Cel: doprowadzić do kompleksowej (nie punktowej) przebudowy torowiska tramwajowego na odcinku Żeromskiego - Rynek Jeżycki/Polna. Synteza 4 równoległych researchów (18-19.09.2026) + 18 miesięcy dotychczasowej dokumentacji sprawy. Zobacz też: `DOSSIER-TOROWISKO.md`, `KANALY-WPLYWU.md`, `pomiary-baasa-2026-05-wyniki.md`.
+
+> **Aktualizacja 20.10.2026** (pisma ZDM-RO.401.544.2026.8 z 02.10 i ZDM-PK.01520.249.2026.13 z 19.10.2026): w zadaniu WPF ZDM/P/009 "Przebudowa utwardzonych ulic krajowych, wojewódzkich i powiatowych" wydzielono pozycję "Przebudowa ul. Dąbrowskiego na odcinku od F. Roosevelta do ul. S. Żeromskiego": 250 000 zł na 2026 r. (potwierdzone w materiałach informacyjnych do projektu budżetu 2026, BIP) i 2 000 000 zł na 2027 r. (tylko pismo ZDM). Według ZDM "trwa doszczegółowienie zakresu", zadania nie przekazano PIM, a przebudowa torowiska jest "tylko założeniem projektowym". W WPF z 29.09.2026 (XL/741/IX/2026) słowo "Dąbrowsk" nadal nie występuje; zadania tramwajowego dla Dąbrowskiego w WPF brak. Wnioski z art. 241 kpa do zakresu dokumentacji (analiza akustyczna, pełny przekrój z torowiskiem, drgania, pomiary po przebudowie) przekazano do Wydziału Przygotowania Inwestycji ZDM, termin 02.11.2026. Najbliższe okno: projekt budżetu i WPF na 2027 r. do 15.11.2026. Wymóg wiążący dla projektu torowiska: § 48 ust. 3 rozp. MI z 24.06.2022 (rozwiązania redukujące hałas i wibracje). Szczegóły: [`odpowiedzi/2026-10-19_zdm-pk-01520-249-2026-13.md`](odpowiedzi/2026-10-19_zdm-pk-01520-249-2026-13.md), [`odpowiedzi/2026-10-19_zdm-ro-401-544-2026-11.md`](odpowiedzi/2026-10-19_zdm-ro-401-544-2026-11.md).
 
 ## 1. Kto decyduje - poprawka do dotychczasowych założeń
 
@@ -39,6 +41,7 @@ Cel: doprowadzić do kompleksowej (nie punktowej) przebudowy torowiska tramwajow
 Sprawdzone bezpośrednio w załączniku nr 2 (Wykaz przedsięwzięć) do uchwały WPF Nr XXIX/527/IX/2025 z 18.12.2025:
 
 - **Słowo "Dąbrowskiego" nie występuje w całym załączniku ani razu.** Zadanie przebudowy torowiska na tym odcinku formalnie nie istnieje jako przedsięwzięcie WPF.
+- **ZTM, 28.10.2026 (W-ZTM-16212-2026)**: "przebudowa nie została dotychczas uwzględniona w żadnym planie finansowym"; "na obecnym etapie nie opracowano dokumentacji ani kalkulacji kosztów". Notatka: [`odpowiedzi/2026-10-28_ztm-w-ztm-16212-2026.md`](odpowiedzi/2026-10-28_ztm-w-ztm-16212-2026.md).
 - Jedyne przedsięwzięcie, z którego mogłaby być finansowana taka wymiana - **ZTM/P/002** "Odnowa infrastruktury publicznego transportu zbiorowego" (348,3 mln zł łącznie, 2014-2026) - **kończy się w 2026 r. z limitem 0,00 zł na lata 2027-2030**, czyli dokładnie na lata, na które ZTM powołuje się w swojej deklaracji z 01.09.2026 o "wnioskowaniu o zabezpieczenie środków na 2029-2030".
 - **Porównanie z sąsiednią ulicą**: ZTM/P/056 "Przebudowa torowiska w ciągu ul. Kraszewskiego" (odc. Rynek Jeżycki - Zwierzyniecka, bezpośrednio przylega do węzła Dąbrowskiego/Kraszewskiego) ma wpisane **2,7 mln zł na samą dokumentację** (2025-2027), mimo braku porównywalnej dokumentacji stanu technicznego i hałasu. Dąbrowskiego - z udokumentowanymi przekroczeniami norm (BAASA) i pisemnym przyznaniem MPK złego stanu - nie ma nic.
 - Odcinek Dąbrowskiego 2016 (Botaniczna - Przybyszewskiego) był przebudowany za 27,84 mln zł, wyłącznie ze środków własnych Miasta, w 9 miesięcy. Sporny odcinek (Żeromskiego - Rynek Jeżycki/Polna) leży **między dwoma już odnowionymi fragmentami** - "wyspa zaniedbania", możliwa do zweryfikowania mapowo i mocna retorycznie.
