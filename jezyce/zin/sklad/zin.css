@@ -1,0 +1,322 @@
+/* GLOSNE JEZYCE: sklad zinu A5, 8 stron.
+   Fonty: Archivo Black (Omnibus-Type), Source Serif 4 (Adobe), SIL OFL 1.1, pliki w fonts/.
+   Druk domowy: bez spadow, marginesy 10 mm (srodek po zlozeniu 12 mm). */
+
+@font-face {
+  font-family: 'Archivo Black';
+  src: url("fonts/archivoblack/ArchivoBlack-Regular.ttf") format('truetype');
+  font-weight: 400; font-style: normal;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url("fonts/sourceserif4-static/SourceSerif4-opsz12-Regular.ttf") format('truetype');
+  font-weight: 400; font-style: normal;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url("fonts/sourceserif4-static/SourceSerif4-opsz12-SemiBold.ttf") format('truetype');
+  font-weight: 600; font-style: normal;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url("fonts/sourceserif4-static/SourceSerif4-opsz12-Bold.ttf") format('truetype');
+  font-weight: 700; font-style: normal;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url("fonts/sourceserif4-static/SourceSerif4-opsz12-ExtraBold.ttf") format('truetype');
+  font-weight: 800; font-style: normal;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url("fonts/sourceserif4-static/SourceSerif4-opsz12-Italic.ttf") format('truetype');
+  font-weight: 400; font-style: italic;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url("fonts/sourceserif4-static/SourceSerif4-opsz12-BoldItalic.ttf") format('truetype');
+  font-weight: 700; font-style: italic;
+}
+/* statyczne instancje opsz 12 z Google Fonts (osadzane jako TrueType); zmienne zrodla: github.com/google/fonts/tree/main/ofl/sourceserif4 (pochodzenie plikow: fonts/ZRODLA-FONTOW.txt) */
+
+:root {
+  --ink: #161616;
+  --brick: #B83A1B;
+  --yellow: #F2B33D;
+  --y30: #FBE8C5;
+  --y50: #F8D99E;
+  --ref: #555555;
+  --cap: #5e5e5e;
+  --dots: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Ccircle cx='2' cy='2' r='0.9' fill='%23B8781A' fill-opacity='0.38'/%3E%3Ccircle cx='6' cy='6' r='0.9' fill='%23B8781A' fill-opacity='0.38'/%3E%3C/svg%3E");
+  --dots-ink: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Ccircle cx='2' cy='2' r='0.8' fill='%23161616' fill-opacity='0.16'/%3E%3Ccircle cx='6' cy='6' r='0.8' fill='%23161616' fill-opacity='0.16'/%3E%3C/svg%3E");
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; }
+body {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 9.5pt;
+  line-height: 12.4pt;
+  color: var(--ink);
+  font-kerning: normal;
+  font-optical-sizing: auto;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+
+/* ---------- strona ---------- */
+.page {
+  width: 148mm; height: 210mm;
+  position: relative; overflow: hidden;
+  background: #fff;
+  break-after: page; page-break-after: always;
+}
+/* strony nieparzyste = prawe: wewnetrzny margines po lewej */
+.page.right { padding: 10mm 10.2mm 10mm 12.4mm; }
+.page.left  { padding: 10mm 12.4mm 10mm 10.2mm; }
+.main {
+  height: 184mm;
+  display: flex; flex-direction: column;
+  position: relative;
+}
+.page.nofolio .main { height: 190mm; }
+
+.folio {
+  position: absolute; bottom: 10mm; height: 4.2mm;
+  display: flex; align-items: center; justify-content: space-between;
+  font-family: 'Archivo Black', sans-serif; font-size: 6.8pt; line-height: 4.2mm;
+  letter-spacing: 0.4pt; text-transform: uppercase;
+  border-top: 0.35mm solid var(--ink);
+  padding-top: 0;
+}
+.right .folio { left: 12.4mm; right: 10.2mm; }
+.left  .folio { left: 10.2mm; right: 12.4mm; flex-direction: row-reverse; }
+.folio .num {
+  background: var(--ink); color: #fff; min-width: 6mm; height: 4.2mm;
+  text-align: center; font-size: 7.5pt; letter-spacing: 0;
+}
+.folio .run { color: var(--ink); padding-top: 0.6mm; }
+
+/* ---------- typografia ---------- */
+h1, h2, h3, .ab { font-family: 'Archivo Black', sans-serif; font-weight: 400; }
+h2 {
+  font-size: 20pt; line-height: 20.5pt;
+  text-transform: uppercase; letter-spacing: -0.2pt;
+  margin: 0 0 2.6mm; text-wrap: balance; hyphens: manual;
+}
+h2 .hl {
+  background: linear-gradient(transparent 52%, var(--yellow) 52%, var(--yellow) 94%, transparent 94%);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+h3 {
+  font-size: 10.5pt; line-height: 12pt; color: var(--brick);
+  text-transform: uppercase; margin: 2.6mm 0 1.1mm; hyphens: manual;
+  letter-spacing: 0.1pt;
+}
+p { margin: 0 0 1.9mm; text-wrap: pretty; }
+.lead { font-size: 10.5pt; line-height: 13.4pt; font-weight: 600; }
+b, strong { font-weight: 700; }
+.r { font-size: 8pt; color: var(--ref); hyphens: manual; font-weight: 400; letter-spacing: -0.05pt; }
+.page .r { white-space: nowrap; }
+table .r { white-space: normal; }
+.nw { white-space: nowrap; }
+.trzeba { color: var(--brick); font-weight: 800; hyphens: manual; white-space: nowrap; }
+.todo {
+  font-family: 'Archivo Black', sans-serif; font-size: 7.5pt; letter-spacing: 0.2pt;
+  border: 0.3mm dashed var(--ink); padding: 0.2mm 1mm; white-space: nowrap;
+  background: #fff;
+}
+
+/* ---------- zdjecia ---------- */
+figure { margin: 0; position: relative; }
+figure img {
+  display: block; width: 100%; object-fit: cover;
+  border: 0.55mm solid var(--ink);
+}
+figcaption {
+  font-size: 7pt; line-height: 8.3pt; color: var(--cap);
+  margin-top: 0.9mm; hyphens: manual; text-wrap: pretty;
+  font-weight: 400;
+}
+/* tasma klejaca (element zinowy) */
+.tape::before {
+  content: ""; position: absolute; z-index: 2;
+  width: 17mm; height: 4.6mm; top: -2.1mm; left: 7mm;
+  background: rgba(242, 179, 61, 0.78);
+  transform: rotate(-5deg);
+  border-left: 0.3mm dashed rgba(22,22,22,0.25);
+  border-right: 0.3mm dashed rgba(22,22,22,0.25);
+}
+.tape.tr::before { left: auto; right: 6mm; transform: rotate(4deg); }
+/* zdjecia na samej gorze strony: tasma w obrebie marginesu 10 mm */
+.tape.in::before { top: 0.9mm; }
+.main > h2:first-child { padding-top: 0.8mm; }
+
+/* ---------- ramki ---------- */
+.box {
+  border: 0.5mm solid var(--ink);
+  padding: 2.4mm 3mm 2.2mm;
+  box-shadow: 1.3mm 1.3mm 0 var(--ink);
+  margin-right: 1.4mm;
+  background: #fff;
+}
+.box.y {
+  background-color: var(--yellow);
+  background-image: var(--dots);
+  background-size: 1.7mm 1.7mm;
+}
+.box.dots {
+  background-image: var(--dots-ink);
+  background-size: 1.7mm 1.7mm;
+}
+.box h3 { margin-top: 0; color: var(--ink); }
+.box p:last-child, .box ul:last-child, .box ol:last-child { margin-bottom: 0; }
+.box.y .r { color: #2b2b2b; }
+
+/* ---------- listy ---------- */
+ul.sq, ol.num { list-style: none; margin: 0; padding: 0; }
+ul.sq > li { position: relative; padding-left: 4mm; margin-bottom: 1.25mm; text-wrap: pretty; }
+ul.sq > li::before {
+  content: ""; position: absolute; left: 0.2mm; top: 1.45mm;
+  width: 1.9mm; height: 1.9mm; background: var(--brick);
+}
+ol.num { counter-reset: n; }
+ol.num > li { counter-increment: n; position: relative; padding-left: 6.6mm; margin-bottom: 1.5mm; text-wrap: pretty; }
+ol.num > li::before {
+  content: counter(n); position: absolute; left: 0; top: 0.15mm;
+  width: 4.4mm; height: 4.4mm; background: var(--brick); color: #fff;
+  font-family: 'Archivo Black', sans-serif; font-size: 7.8pt; line-height: 4.4mm; text-align: center;
+}
+.box.y ol.num > li::before { background: var(--ink); }
+
+/* ================= STRONA 1: okladka ================= */
+.cover .kicker {
+  background: var(--ink); color: #fff;
+  font-family: 'Archivo Black', sans-serif; font-size: 8.4pt; letter-spacing: 0.9pt;
+  text-transform: uppercase; padding: 1.3mm 2.5mm 1.1mm; align-self: flex-start;
+}
+.cover .mast {
+  font-family: 'Archivo Black', sans-serif; font-weight: 400;
+  font-size: 58pt; line-height: 50pt; letter-spacing: -1.2pt;
+  margin: 3.2mm 0 3mm; text-transform: uppercase; position: relative;
+}
+.cover .mast .l2 { color: var(--brick); display: block; }
+.cover .mast .waves { position: absolute; right: 0; top: 0.5mm; width: 30mm; height: 17mm; }
+.cover figure img { height: 94mm; object-position: 50% 50%; }
+.cover .tag {
+  font-size: 13.5pt; line-height: 16.5pt; font-weight: 700; font-style: italic;
+  margin: 3.2mm 0 3.4mm; text-wrap: balance;
+}
+.cover .inside { font-size: 10pt; line-height: 13pt; }
+.cover .inside b.ab { font-family: 'Archivo Black', sans-serif; font-weight: 400; text-transform: uppercase; font-size: 9pt; letter-spacing: 0.3pt; }
+.cover .date {
+  margin-top: auto; font-family: 'Archivo Black', sans-serif; font-size: 7.8pt; letter-spacing: 0.3pt;
+  text-transform: uppercase; border-top: 0.5mm solid var(--ink); padding-top: 1.6mm;
+  display: flex; justify-content: space-between;
+}
+
+/* ================= STRONA 2 ================= */
+.p2 .ph-float { float: left; width: 60mm; margin: 0.8mm 4.4mm 2mm 0; }
+.p2 .ph-float img { height: 89mm; object-position: 50% 50%; }
+.p2 p { font-size: 10pt; line-height: 13.2pt; }
+.p2 p.lead { font-size: 10.8pt; line-height: 13.8pt; }
+.p2 .box p { font-size: 9.5pt; line-height: 12.4pt; }
+.p2 .pull {
+  clear: both; font-family: 'Archivo Black', sans-serif; font-size: 12.5pt; line-height: 14.5pt;
+  text-transform: uppercase; color: var(--brick); margin: 2.2mm 0 2.8mm; padding: 2mm 0;
+  border-top: 0.6mm solid var(--ink); border-bottom: 0.6mm solid var(--ink); text-wrap: balance;
+}
+.p2 .box { margin-top: auto; }
+
+/* ================= STRONA 3 ================= */
+.p3 .top { display: flex; gap: 4mm; align-items: stretch; margin-bottom: 1.5mm; }
+.p3 .top .box { flex: 1; }
+.p3 .top .box h3 { font-size: 13pt; line-height: 14pt; color: var(--brick); }
+.p3 .top .box ul.sq > li { font-size: 9pt; line-height: 11.4pt; margin-bottom: 1mm; }
+.p3 .top figure { width: 37mm; flex: none; display: flex; flex-direction: column; }
+.p3 .top figure img { height: auto; flex: 1; min-height: 0; object-position: 50% 50%; }
+.p3 h2 { font-size: 16pt; line-height: 17pt; margin-top: 2.6mm; margin-bottom: 2.2mm; }
+.p3 > .main > ul.sq > li { margin-bottom: 1mm; }
+.p3 .wide img { height: 34mm; object-position: 50% 50%; }
+.p3 .wide { margin-top: auto; }
+
+/* ================= STRONA 4 ================= */
+.p4 .stats { display: flex; gap: 3mm; margin: 1mm 1.4mm 1.4mm 0; }
+.p4 .stat {
+  flex: 1; border: 0.5mm solid var(--ink); box-shadow: 1.3mm 1.3mm 0 var(--brick);
+  padding: 1.6mm 2.6mm 1.6mm; display: flex; align-items: center; gap: 2.6mm;
+}
+.p4 .stat .big { font-family: 'Archivo Black', sans-serif; font-size: 27pt; line-height: 27pt; color: var(--brick); letter-spacing: -0.8pt; white-space: nowrap; }
+.p4 .stat .big small { font-size: 12pt; letter-spacing: 0; }
+.p4 .stat .lab { font-size: 9pt; line-height: 11pt; }
+.p4 .stat .lab b { font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 8.8pt; display: block; }
+.p4 .src { font-size: 8pt; color: var(--ref); margin: 1.3mm 0 1.4mm; line-height: 10pt; }
+.p4 .who { font-weight: 700; color: var(--ink); }
+.p4 .fl { float: right; width: 58mm; margin: 0.8mm 0 1.5mm 4mm; }
+.p4 .fl img { height: 42mm; object-position: 50% 50%; }
+.p4 h2 { font-size: 19pt; line-height: 19.5pt; }
+.p4 .txt { margin-top: 1.2mm; }
+.p4 .box { margin-top: auto; }
+.p4 .box ol.num > li { margin-bottom: 1.3mm; font-size: 9.2pt; line-height: 11.6pt; }
+
+/* ================= STRONA 5 ================= */
+.p5 .blk { margin-bottom: 1mm; }
+.p5 .blk h3 { margin-top: 2mm; }
+.p5 .fl { float: right; margin: 0.8mm 0 1.6mm 4mm; }
+.p5 .fl.wiad { width: 38mm; }
+.p5 .fl.wiad img { height: 50.6mm; }
+.p5 .fl.chaos { width: 52mm; }
+.p5 .fl.chaos img { height: 39mm; }
+.p5 .end { clear: both; }
+
+/* ================= STRONA 6: tabela ================= */
+.p6 .intro { margin-bottom: 2.2mm; }
+table.prom { width: 100%; border-collapse: collapse; border: 0.5mm solid var(--ink); font-size: 9.6pt; line-height: 11.8pt; }
+table.prom th {
+  background: var(--ink); color: #fff; text-align: left; vertical-align: bottom;
+  font-family: 'Archivo Black', sans-serif; font-weight: 400; font-size: 8pt; line-height: 9.5pt;
+  text-transform: uppercase; letter-spacing: 0.2pt; padding: 1.5mm 1.6mm 1.3mm;
+}
+table.prom td { vertical-align: top; padding: 1.35mm 1.7mm 1.45mm; border-top: 0.25mm solid var(--ink); text-wrap: pretty; }
+table.prom td + td { border-left: 0.25mm solid var(--ink); }
+table.prom tr:nth-child(even) td { background: var(--y30); }
+table.prom td.st { font-weight: 600; }
+table.prom td.st .r { font-weight: 400; }
+table.prom col.c1 { width: 32%; } table.prom col.c2 { width: 31%; } table.prom col.c3 { width: 37%; }
+table.prom td:first-child { font-weight: 700; }
+.p6 .note { margin-top: auto; font-style: italic; }
+.p6 .note .box { font-style: normal; }
+
+/* ================= STRONA 7 ================= */
+.p7 figure img { height: 49mm; object-position: 50% 50%; }
+.p7 .main > p, .p7 ol.num > li { font-size: 9.8pt; line-height: 12.8pt; }
+.p7 figure { margin-bottom: 2.6mm; }
+.p7 ol.num > li { margin-bottom: 1.7mm; }
+.p7 ol.num > li b { font-weight: 700; }
+.p7 .box { margin-top: auto; }
+
+/* ================= STRONA 8 ================= */
+.p8 ol.num > li { margin-bottom: 1.5mm; }
+.p8 .works { margin: 1.6mm 1.4mm 2.6mm 0; }
+.p8 .fine {
+  margin-top: auto; border-top: 0.6mm solid var(--ink); padding-top: 1.8mm;
+  font-size: 8pt; line-height: 9.6pt; display: flex; gap: 3.5mm;
+}
+.p8 .fine p { margin: 0 0 1.2mm; text-wrap: pretty; }
+.p8 .fine .qr {
+  flex: none; width: 21mm; height: 21mm; border: 0.35mm dashed var(--ink);
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  font-family: 'Archivo Black', sans-serif; font-size: 6.5pt; line-height: 7.5pt; text-transform: uppercase;
+  padding: 1mm;
+}
+.p8 .fine .txt { flex: 1; }
+
+/* ---------- impozycja A4 (plik druku) ---------- */
+.sheet {
+  width: 297mm; height: 210mm; display: flex; justify-content: center; overflow: hidden;
+  break-after: page; page-break-after: always;
+}
+.sheet > .page { flex: none; break-after: auto; page-break-after: auto; }
+.sheet:last-child, .page:last-child { break-after: auto; page-break-after: auto; }

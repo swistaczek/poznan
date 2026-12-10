@@ -1,0 +1,14 @@
+Fonty uzyte w zinie GLOSNE JEZYCE (pobrane 10.12.2026). Wszystkie na licencji SIL Open Font License 1.1 (pelny tekst licencji z informacja o prawach autorskich w plikach OFL.txt w katalogach). Licencja OFL nie zastrzega nazw fontow (brak Reserved Font Name w plikach OFL.txt).
+
+archivoblack/ArchivoBlack-Regular.ttf
+  projekt: Omnibus-Type, Copyright 2017 The Archivo Black Project Authors
+  plik: https://raw.githubusercontent.com/google/fonts/main/ofl/archivoblack/ArchivoBlack-Regular.ttf
+  licencja: archivoblack/OFL.txt (https://raw.githubusercontent.com/google/fonts/main/ofl/archivoblack/OFL.txt)
+
+sourceserif4-static/SourceSerif4-opsz12-*.ttf (instancje statyczne, rozmiar optyczny 12, uzyte w skladzie)
+  projekt: Frank Griesshammer (Adobe), Copyright 2014 The Source Serif 4 Project Authors
+  Google Fonts API: https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,12,400;0,12,600;0,12,700;0,12,800;1,12,400;1,12,700
+  pliki z https://fonts.gstatic.com/s/sourceserif4/v15/
+  licencja: sourceserif4-static/OFL.txt (ta sama co dla zrodel zmiennych: https://raw.githubusercontent.com/google/fonts/main/ofl/sourceserif4/OFL.txt)
+  Powod uzycia instancji statycznych: Chrome osadza fonty zmienne w PDF jako Type 3; instancje statyczne osadzaja sie jako TrueType (CID).
+  Zrodla zmienne (nieumieszczone w repo): https://github.com/google/fonts/tree/main/ofl/sourceserif4
