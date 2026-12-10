@@ -2,7 +2,7 @@
 title: "Bartosz Derech — III zastępca Prezydenta Poznania"
 type: karta-osoby
 domain: instytucje
-updated: 2026-11-03
+updated: 2026-11-04
 ---
 
 # Bartosz Derech
@@ -11,6 +11,7 @@ III zastępca Prezydenta Miasta Poznania od 1 lipca 2026 r. Odpowiada m.in. za B
 
 ## Aktualizacje
 
+- **2026-11-03 — zespół infrastruktury oświatowej.** W odpowiedzi355 zapowiada na3.11 pierwsze spotkanie osób przewidzianych do zespołu realizacji uchwałyXXXIV/622/IX/2026; ma omówić powołanie, cele i skład. Bez potwierdzenia odbycia/powołania oraz kosztu i harmonogramu. Dokument3.11, publikacja nieustalona, dostęp4.11. [źródło](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT00082DDE) · [raport](../monitoring-poznan/2026/11/2026-11-04.md)
 - **2026-11-02 — kierownictwo ZDM i ZTM.** Według komunikatu UMP Maciej Nestoruk objął ZDM, Jan Gosiewski wrócił do ZTM, a Tomasz Łapszewicz na stanowisko zastępcy ds. Publicznego Transportu Zbiorowego. Derech potwierdził zakończenie czasowego kierowania ZDM przez Gosiewskiego. Bez pozyskanego aktu zatrudnienia i nowych mierników nadzoru. [UMP](https://www.poznan.pl/mim/info/news/nowy-dyrektor-zarzadu-drog-miejskich,289630.html) · [raport](../monitoring-poznan/2026/11/2026-11-03.md)
 - **2026-09-28 — odpowiedź na interpelację 313.2026 (uzupełnienie 15.10).** Podpisana przez Derecha odpowiedź Or-II.0003.1.313.2026 zobowiązuje służby MPK do naprawy platform Piaśnickiej Rynek najpóźniej do końca listopada, po montażu tablic pasażerskich ciężkim sprzętem. Data dodania do BIP i wykonanie nieustalone; dokument odczytany 15.10. [BIP](https://bip.poznan.pl/bip/interpelacje/interpelacja-ws-wymiany-zniszczonej-nawierzchni-przystankowej,NT00081F42/) · [raport](../monitoring-poznan/2026/10/2026-10-15.md)
 

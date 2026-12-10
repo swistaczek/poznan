@@ -5,7 +5,7 @@ tier: 2
 frakcja: KO
 okreg: do weryfikacji
 ocena: inne priorytety — stabilnosc eskalacja instytucjonalna
-updated: 2026-11-03
+updated: 2026-11-04
 source_operacyjny: ../12-rada-miasta-radni/04-profile-neutralni-przeciwnicy.md
 source_dialog: ../wyniki-14-radni-tier2-portrety.md
 ---
@@ -103,6 +103,7 @@ Kotwica proceduralna: myśli kategoriami stabilności ustrojowej i ciągłości 
 
 ## Aktualizacje
 
+- **2026-11-03 — inauguracja VII MRM.** RMP zapowiada na5.11,16:00 otwarcie przez Ganowicza sesji VII Młodzieżowej Rady Miasta i odebranie ślubowania. Następnie wybory przewodniczącego, zastępców, sekretarza i komisji rewizyjnej. Publikacja3.11, dostęp4.11; brak wyników. [źródło](https://www.poznan.pl/mim/rm/news,10522/vii-kadencja-mlodziezowej-rady-miasta-w-czwartek-rozpocznie-dzialalnosc,289664.html) · [raport](../../monitoring-poznan/2026/11/2026-11-04.md)
 - **2026-10-22 — Rada Posnanii.** Zarządzenie 757/2026/P powołuje go do siedmioosobowej Rady Wydawnictwa Miejskiego Posnania do 30.09.2033, na okres powołania dyrektora. Dokument i wejście w życie 22.10; publikacja nieustalona, odczyt aktu 26.10. Brak informacji o wynagrodzeniu. [BIP](https://bip.poznan.pl/bip/zarzadzenia-prezydenta/757-2026-p,NT001BE656/) · [raport](../../monitoring-poznan/2026/10/2026-10-26.md)
 - **2026-10-16 — XLI sesja 27.10,09:00; uzupełnienie historyczne 20.10.** Opublikowany porządek obejmuje m. in. PU 276–280,281,252/255,261/262 i 259. Dokument 16.10, publikacja 16.10,16:01; PDF odczytanyOCR 20.10. To etap skierowania pod obrady, bez podjętych uchwał. [BIP](https://bip.poznan.pl/bip/sesje/xli,100057/) · [raport](../../monitoring-poznan/2026/10/2026-10-20.md).
 
