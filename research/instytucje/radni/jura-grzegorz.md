@@ -44,6 +44,8 @@ Prompt: [`../../prompty/14-radni-tier2-portrety.md`](../../prompty/14-radni-tier
 
 ## Aktualizacje
 
+- **2026-10-14 — termin opiniowania PU 261.** Jura odpowiada za treść porządku KKiN opublikowanego o 14:10: komisja 21.10, 16:30 na budowie Teatru Muzycznego ma opiniować utworzenie „Poznańskich Miejsc Kultury”, a także PU 250 o pomocy finansowej na utrzymanie ekspozycji pod Placem Kolegiackim. Nie ustalono opinii ani kwot. [BIP](https://bip.poznan.pl/bip/kalsam.html?co=posiedzenie&id=99998) · [raport](../../monitoring-poznan/2026/10/2026-10-15.md)
+
 ### Interpelacje BIP
 
 - **2026-10-30 — RM-VI.0003.288.2026.** Derech30.10: etap2/3 dokumentacji węzła Poznań Suchy Las przedłużono do31.12.2027. Obornicka/Nowa Obornicka i Nowa Kurpińskiego bez środków; pięć miejskich węzłów ma finansowanieWPF2026–2029/Fundusz Spójności. Nowa Szymanowskiego: wniosek budżetowy po projekcie. Koncepcja przejazdu Umultowska kosztowała147600zł; brak odpowiedziPKP na pytania17.03/17.09 według pisma. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT000819EA) · [raport](../../monitoring-poznan/2026/11/2026-11-03.md) <!-- bip-interpelacja:NT000819EA -->

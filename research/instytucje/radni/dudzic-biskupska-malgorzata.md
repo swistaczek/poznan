@@ -111,6 +111,8 @@ Myśli jak audytor finansowy w jednej osobie z główną księgową korporacji: 
 
 ## Aktualizacje
 
+- **2026-10-19 — komisja budżetowa 26.10,14:30.** Nowe zaproszenie przewodniczącej obejmuje m. in. targowiska, podatek 2027, kulturę, PFRON, obsługę danych/cyberbezpieczeństwo i konsolidację lecznictwa. Publikacja 19.10,11:34; dostęp 20.10. Porządek nie dowodzi opinii ani wyniku głosowania. [BIP100077](https://bip.poznan.pl/bip/kalsam.html?co=posiedzenie&id=100077) · [raport](../../monitoring-poznan/2026/10/2026-10-20.md).
+
 ### Interpelacje BIP
 
 - **2026-10-30 — RM-VI.0003.288.2026.** Derech30.10: etap2/3 dokumentacji węzła Poznań Suchy Las przedłużono do31.12.2027. Obornicka/Nowa Obornicka i Nowa Kurpińskiego bez środków; pięć miejskich węzłów ma finansowanieWPF2026–2029/Fundusz Spójności. Nowa Szymanowskiego: wniosek budżetowy po projekcie. Koncepcja przejazdu Umultowska kosztowała147600zł; brak odpowiedziPKP na pytania17.03/17.09 według pisma. [BIP](https://bip.poznan.pl/bip/interpelacje.html?co=print&noteid=NT000819EA) · [raport](../../monitoring-poznan/2026/11/2026-11-03.md) <!-- bip-interpelacja:NT000819EA -->
