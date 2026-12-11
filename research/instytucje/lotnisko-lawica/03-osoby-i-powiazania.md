@@ -42,7 +42,7 @@ Rzecznicy spółki: Błażej Patryn (2024-2025, spór zbiorowy) [M30]; Marcin We
 
 - **Miasto Poznań**: prawa z udziałów wykonuje Prezydent Jacek Jaśkowiak (KO; prezydent od 2014, kadencja 2024-2029) [B10]. Nadzór właścicielski nad spółkami z udziałem Miasta: Biuro Nadzoru Właścicielskiego, podległe Prezydentowi (zarządzenie 469/2026/P) [B10]. Dyrektor BNW w 2025: Jarosław Płaszczak [M22]. Prezydent podpisał uzasadnienie wynagrodzenia zarządu spółki [B5].
 - **Województwo Wielkopolskie**: marszałek Marek Woźniak (KO), marszałek od X 2005, ponownie wybrany 20.05.2024; Zarząd Województwa: wicemarszałkowie Wojciech Jankowiak (PSL) i Krzysztof Grabowski (PSL), członkowie Jacek Bogusławski (KO) i Katarzyna Kretkowska (Lewica) [M42]. Członków RN z ramienia województwa wyznacza Zarząd Województwa [B3].
-- **PPL S.A.**: jedyny akcjonariusz CPK sp. z o.o., ta w 100% Skarbu Państwa [K3, K4]. Prezes PPL od 2025 r. wg prasy: Łukasz Chaberski [M41]. W 2022 r. zmianę zarządu Ławicy inicjowało PPL (wg GW, prezes PPL Andrzej Ilków) [M35, jedno źródło]. Stanowiska PPL w sprawie listów z 2025 i 2026 r. brak.
+- **PPL S.A.**: jedynym akcjonariuszem jest CPK sp. z o.o., ta w 100% Skarbu Państwa [K3, K4]. Prezes PPL od 2025 r. wg prasy: Łukasz Chaberski [M41]. W 2022 r. zmianę zarządu Ławicy inicjowało PPL (wg GW) [M35, jedno źródło]. Uzgodnienie nowego zarządu Ławicy w VII 2024 r. umożliwiła wg GW wcześniejsza zmiana prezesa PPL, którym został Andrzej Ilków [M35]. Stanowiska PPL w sprawie listów z 2025 i 2026 r. brak.
 
 ## Marcin Gołek
 
