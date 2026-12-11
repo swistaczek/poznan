@@ -91,7 +91,7 @@ Pliki: Repozytorium Dokumentów Finansowych (bezpłatnie). Biegły rewident 2026
 ## Koszty pracy: weryfikacja liczb z interpelacji
 
 - Interpelacja: 41 904 630 zł (2023), 52 039 127 zł (2024), 78 481 220 zł (2025); wzrost 36 576 590 zł, czyli 87,3% [B7].
-- Kontrola: 36 576 590 / 41 904 630 = 0,873. Rok do roku: 2024 +24,2%, 2025 +50,8% (wyliczenie). 2023 niezależnie z prasy: 35,4% z 118,2 mln zł = 41,8 mln zł [F2]; 2022 32,5 mln zł x 1,29 = 41,9 mln zł [F1]. 2025 "prawie 78,5 mln zł" [F4, F6].
+- Kontrola: 36 576 590 / 41 904 630 = 0,873. Rok do roku: 2024 +24,2%, 2025 +50,8% (wyliczenie). 2023 niezależnie z prasy: 35,4% z 118,2 mln zł = 41,8 mln zł [F2]; 2022 32,5 mln zł [F1] x 1,29 [F2] = 41,9 mln zł. 2025 "prawie 78,5 mln zł" [F4, F6].
 - Pozycja obejmuje wynagrodzenia oraz "ubezpieczenia społeczne i inne świadczenia", nie same pensje.
 - Przyczyny wg omówień SF: zatrudnienie +18% (2024) i +16% (2025); płace: 2024 +10% (zarząd w sporze zbiorowym), 2025 średnia płaca brutto ok. +30% [F3, F4, M28]. Kontrola: 1,16 x 1,30 = 1,508, co odpowiada 78,48 / 52,04 (wyliczenie).
 - Skala: w latach 2023-2025 pasażerowie +48,5%, przychody +48%, koszty op. +40%, koszty pracy +87% (wyliczenie) [F5, F7]. Udział kosztów pracy w przychodach: ok. 32% (2023), 31% (2024), 41% (2025) (wyliczenie). Porównanie 2023: Rzeszów 9%, Wrocław 13%, Katowice 25% [F11]; porty różnie korzystają z outsourcingu, wskaźniki nie są w pełni porównywalne.

@@ -8,7 +8,7 @@ updated: 2026-12-11
 
 # Nadzór, prawo, dokumenty
 
-Część dossier [Ławica](index.md). Źródła: [zrodla.md](zrodla.md). Teksty ustaw z ELI Sejmu [L1-L13]. "(analiza)" = interpretacja z notatek researchu, nie rozstrzygnięcie; ocena prawna konkretnych zachowań należy do właściwych organów i sądów.
+Część dossier [Ławica](index.md). Źródła: [zrodla.md](zrodla.md). Teksty ustaw: ELI Sejmu [L4-L13], ksh wg serwisów z tekstem ustawy [L1-L3]. "(analiza)" = interpretacja z notatek researchu, nie rozstrzygnięcie; ocena prawna konkretnych zachowań należy do właściwych organów i sądów.
 
 ## 1. Kto może badać sprawę
 
@@ -97,10 +97,9 @@ Uwaga terminologiczna: "art. 296" może oznaczać art. 296 ksh (absolutorium a p
 - Rejestr Korzyści (art. 12 ustawy antykorupcyjnej, prowadzi PKW) obejmuje m.in. zastępców prezydentów miast; nie obejmuje członków zarządów spółek komunalnych [L11]. Zdarzenie z VII 2024 opisane przez radną poprzedza objęcie przez M. Gołka funkcji zastępcy (analiza).
 - Oświadczenia majątkowe M. Gołka jako zastępcy (pierwsze i za 2025): BIP [B9]. Nie analizowano (nie dotyczą zarzutu).
 
-## 8. Przepisy ogólne o świadczeniach nieodpłatnych (bez oceny konkretnych osób)
+## 8. Kwalifikacja karna i podatkowa: poza zakresem
 
-- Kodeks karny (t.j. Dz.U. 2024 poz. 17) [L12]: art. 115 § 19 (osoba pełniąca funkcję publiczną, m.in. osoba zatrudniona w jednostce dysponującej środkami publicznymi, chyba że wykonuje wyłącznie czynności usługowe), art. 228-229 (przyjęcie i udzielenie korzyści w związku z pełnieniem funkcji), art. 296 (nadużycie zaufania), art. 296a (łapownictwo menedżerskie). Kluczowe znamię art. 228: związek z pełnieniem funkcji. Ocena wyłącznie organów ścigania i sądów; postępowań nie znaleziono.
-- Podatki (na podstawie komentarzy, tekstów ustaw w ISAP nie sprawdzono) [L15]: art. 16 ust. 1 pkt 28 ustawy o CIT wyłącza z kosztów podatkowych koszty reprezentacji, w szczególności gastronomię i napoje, w tym alkoholowe; art. 21 ust. 1 pkt 68a ustawy o PIT zwalnia świadczenia promocyjne do 200 zł jednorazowo.
+- Dossier nie analizuje kwalifikacji karnej ani podatkowej opisanych zdarzeń. Nie ustalono, czy usługa została wykonana, żaden organ nie wszczął postępowania (stan 11.12.2026), ocena należy wyłącznie do organów ścigania, organów podatkowych i sądów. Teksty ustaw: kk [L12], CIT i PIT [L15].
 
 ## 9. Dokumenty: co, gdzie, w jakim trybie
 
@@ -127,4 +126,4 @@ Konkretne pytania i wnioski z adresatami: [05](05-pytania-i-nastepne-kroki.md).
 
 - Port Lotniczy Łódź (95,73% Miasta Łodzi): kontrola Urzędu Miasta 16.06-15.08.2025 za 2024 r. zakwestionowała m.in. ok. 110 dni delegacji prezes, delegacje pracowników ok. 200 tys. zł, wydatki reprezentacyjne ponad 17 tys. zł; prezes nazwała zarzuty "absurdalnymi", wcześniej RN nie stwierdziła uchybień i udzieliła absolutorium; RN odwołała prezes 19.08.2026 na posiedzeniu zwołanym z inicjatywy Miasta [C3, C4, C5, C6].
 - Port Lotniczy Lublin S.A., NIK (I/24/002/LLU, 2025): zawyżone wynagrodzenie stałe dwóch członków zarządu (łącznie o 3,5 tys. zł mies.) wobec uchwały WZA i ustawy kominowej, odprawa 66 tys. zł z naruszeniem art. 7 tej ustawy, prywatne korzystanie z mienia spółki bez podstawy w uchwale WZA, nieprawidłowości w 3 z 4 badanych zamówień [C7].
-- Cenniki VIP: Gdańsk, kompleksowa obsługa VIP 500 zł netto za pasażera, kolejny 400 zł, za operację; wynajem saloniku 250 zł za godzinę [C1]. Rzeszów, salonik VIP 400 zł netto za osobę za godzinę [C2]. Ławica: plik z 2021 r. (wynajem do 2 osób 350 zł netto za godzinę, każda kolejna 150 zł) znany tylko z opisu wyszukiwarki [S2]; aktualnego cennika i zasad nieodpłatnych zaproszeń brak. Skala (wyliczenie): 2 osoby wg cennika Gdańska to 900 zł netto, 1107 zł brutto za operację.
+- Cenniki VIP: Gdańsk, kompleksowa obsługa VIP 500 zł netto za pasażera, kolejny 400 zł, za operację; wynajem saloniku 250 zł za godzinę [C1]. Rzeszów, salonik VIP 400 zł netto za osobę za godzinę [C2]. Ławica: plik z 2021 r. (wynajem do 2 osób 350 zł netto za godzinę, każda kolejna 150 zł) znany tylko z opisu wyszukiwarki [S2]; aktualnego cennika i zasad nieodpłatnych zaproszeń brak. Cennik innego portu nie jest wyceną zdarzenia opisanego w liście: nie ustalono, czy i jaką usługę wykonano.

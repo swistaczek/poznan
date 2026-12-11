@@ -44,7 +44,7 @@ Adresat: Prezydent Miasta Poznania, pl. Kolegiacki 17, 61-841 Poznań; pk@um.poz
 5. Czy umowa spółki z 30.06.2026 wyłącza lub ogranicza prawo kontroli wspólnika (art. 213 § 3 ksh); jakie zmiany wprowadzono 29.07.2025 i 30.06.2026 w zasadach obsadzania organów.
 6. Kontrola RN z 2025 r.: sprawozdanie przedstawicieli Miasta w RN, rekomendacje, stan ich wdrożenia.
 7. Czy Prezydent zwrócił się do Pierwszego Zastępcy o wyjaśnienia w sprawie opisanej przez radną i czy je otrzymał.
-8. Czy PIM sp. z o.o. w 2024 r. miała umowy, uzgodnienia lub wspólne projekty z portem (kontekst: funkcja M. Gołka w PIM w VII 2024).
+8. Wykaz umów między PIM sp. z o.o. a portem w latach 2023-2025 (przedmiot, okres, wartość), jeśli takie zawarto.
 9. Czy Miasto otrzymywało w latach 2024-2026 informacje o nieodpłatnych usługach VIP lotniska dla osób pełniących funkcje publiczne w UMP i spółkach miejskich; jakie zasady obowiązują osoby z UMP przy takich zaproszeniach.
 
 ## C. Rada Miasta Poznania i radni
@@ -58,7 +58,7 @@ Adresat: Prezydent Miasta Poznania, pl. Kolegiacki 17, 61-841 Poznań; pk@um.poz
 Adresat: Marszałek Województwa Wielkopolskiego, al. Niepodległości 34, 61-714 Poznań; kancelaria@umww.pl; e-Doręczenia AE:PL-36275-98241-EEETD-21. Ścieżka polityczna: zapytanie radnego sejmiku do Zarządu Województwa.
 
 1. Czy wpłynął wniosek radnej Jemielity o niezależny audyt i zabezpieczenie dokumentacji (zna go tylko [M7]); jeśli tak, jaka odpowiedź.
-2. Dlaczego nie odbyła się zapowiadana w VI 2025 kontrola z udziałem pracowników UMWW [M22, M8, B14].
+2. Czy odbyła się zapowiadana w VI 2025 kontrola z udziałem pracowników UMWW; jeśli nie, z jakiego powodu [M22, M8, B14].
 3. Stanowisko przedstawicieli województwa w RN wobec listu z 2026 r.; sposób głosowania nad uchwałą z art. 4 ust. 3 ustawy kominowej.
 4. Czy UMWW otrzymał wynik kontroli RN z 2025 r. i rekomendacje.
 
@@ -112,5 +112,5 @@ Procedura wewnętrzna spółki (jeśli istnieje), kanał zewnętrzny RPO lub org
 5. Pełne teksty: Głos Wielkopolski [M2, M3, M8, M24], Onet 20.06.2025 [M20], materiał Telewizji WTK z wypowiedzią Prezydenta.
 6. Odpowiedź na interpelację (ok. 22.12.2026) i ewentualne stanowiska M. Gołka, prezesa Bykowskiego, PPL, marszałka.
 7. Aktualny cennik saloniku VIP Ławicy (plik z 2021 r. nieotwierany [S2]).
-8. ISAP: art. 255 pkt 3 Pzp, art. 293 ksh, art. 304 § 2 kpk, kompetencje RIO, aktualny t.j. ustawy antykorupcyjnej, art. 16 ust. 1 pkt 28 CIT, art. 21 ust. 1 pkt 68a PIT.
+8. ISAP: art. 255 pkt 3 Pzp, art. 293 ksh, art. 304 § 2 kpk, kompetencje RIO, aktualny t.j. ustawy antykorupcyjnej.
 9. CBOSA: III OSK 2704/21, I OSK 839/17, wyrok NSA o karcie płatniczej spółki komunalnej (sygnatura), III OSK 4057/21 (spółka lotniskowa i tajemnica przedsiębiorcy) [do weryfikacji].

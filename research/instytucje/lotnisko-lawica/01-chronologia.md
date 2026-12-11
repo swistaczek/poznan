@@ -23,11 +23,11 @@ Część dossier [Ławica](index.md). Źródła: [zrodla.md](zrodla.md). Daty KR
 
 ## 2024: okres, którego dotyczą zarzuty
 
-- 21.06.2024: mecz Polska-Austria 1:3, Olympiastadion Berlin, grupa D Euro 2024 [E1, E2]. Bykowski jest wtedy wiceprezesem [K1]. (zarzut) Wyjazd prezesa na ten mecz opisano jako "spotkanie z kontrahentem" [M7]. Interpelacja pisze o "meczu otwarcia" w Berlinie: błąd, mecz otwarcia Niemcy-Szkocja 14.06.2024 w Monachium [B7, E3].
+- 21.06.2024: mecz Polska-Austria 1:3, Olympiastadion Berlin, grupa D Euro 2024 [E1, E2]. Bykowski jest wtedy wiceprezesem [K1]. (zarzut) Według listu wyjazd G. Bykowskiego (wtedy wiceprezesa) na ten mecz opisano jako "spotkanie z kontrahentem" [M7]; spółka i prezes nie odnieśli się publicznie. Interpelacja pisze o "meczu otwarcia" w Berlinie: błąd, mecz otwarcia Niemcy-Szkocja 14.06.2024 w Monachium [B7, E3].
 - VII 2024 (wg [M7] "połowa 2024"): (zarzut) mail służbowy z lotniska o bezpłatnej usłudze full VIP dla M. Gołka (wiceprezes PIM) i osoby towarzyszącej oraz prośba o szampana; nazwa w źródłach: "Jean Michel Rosé" [M1] albo "Jean Michael Rose" [M7] [M1, M5, M7]. Dzienna data nieznana. Jeśli mail powstał przed 26.07.2024, spółka nie miała formalnie prezesa; nie wiadomo, kogo dotyczy zwrot "Pan Prezes".
 - 25.07.2024: NZW, uchwała nr 2 w sprawie zasad kształtowania i wysokości wynagrodzeń członków zarządu [B13]. Koniec kadencji Ławnickiego [M35].
 - 26.07.2024: RN powołuje Bykowskiego na prezesa, kadencja 3 lata, zarząd jednoosobowy [M32, M35]. Według money.pl skład zarządu uzgodnili prezes PPL, Prezydent Jaśkowiak i wicemarszałek Jankowiak [M35]. Wpis KRS 18.09.2024 (wpis 80; ten sam wpis wykreśla dwóch członków RN) [K1].
-- 2024: (zarzut) salonik VIP. List z 2025: bezpłatne jedzenie i picie dla znajomych prezesa kosztowało ok. 180 tys. zł w 2024 r. [M21]. List z 2026 wg [M7]: utrzymanie saloniku "nawet 200 tys. zł". Różne miary, nie dwie wersje jednej liczby.
+- 2024: (zarzut) salonik VIP. List z 2025: bezpłatne jedzenie i picie dla znajomych prezesa miało kosztować ok. 180 tys. zł w 2024 r. [M21]; prezes wg [M23]: "nie kosztowało to na pewno 180 tys. zł". List z 2026 wg [M7]: utrzymanie saloniku "nawet 200 tys. zł". Różne miary, nie dwie wersje jednej liczby.
 - (zarzut, list 2025) koniec 2024: zakup 9 aut w przetargu z jedną ofertą w okresie świątecznym. Bykowski: za cenę 5 aut kupiono 9 (wyprzedaż rocznika) [M21].
 - 25.09.2024: wchodzi w życie ustawa o ochronie sygnalistów; rozdział o zgłoszeniach zewnętrznych od 25.12.2024 [L7].
 - 6.11.2024 (wpis 82): z RN wychodzi przewodniczący z ramienia PPL, wchodzą 2 osoby [K1, B3].
@@ -40,8 +40,8 @@ Część dossier [Ławica](index.md). Źródła: [zrodla.md](zrodla.md). Daty KR
 - 18.03.2025: mediacje w sporze zbiorowym [M28]. 25.03 i 3.04.2025: pikieta ponad 100 osób przed terminalem, zapowiedź blokady [M30, M31].
 - 9.06.2025: SF za 2024 złożone w KRS z opinią biegłego i uchwałą [K1].
 - 20.06.2025 (pt): Onet (Łukasz Cieśla) opisuje anonimowy list pracowników; tytuł wg [M23]: "Nasz prezes stworzył sobie prywatny folwark" [M20]. Tego dnia:
-  - (zarzut) darmowy salon VIP dla znajomych prezesa, specjalna obsługa rodziny właściciela dealera aut, zakup aut, dostawy sof, ginu i oprogramowania za ok. 180 tys. zł od firmy byłego lokalnego polityka, golf w delegacjach, faworyzowanie firm, odejścia księgowych [M21, M23].
-  - druga strona: dealer twierdzi, że płacił za salon VIP w 2024; dostawca, że sofy były "po kosztach"; Bykowski przyznaje bezpłatne zaproszenia do saloniku osób, z którymi lotnisko współpracuje lub planuje współpracę; zarzut ustawiania przetargów to "bardzo poważna i bezpodstawna insynuacja" (cyt. za Onetem) [M21]. Autorów listu nazywa "sfrustrowanymi zwolennikami" Wiatrowskiego [M23].
+  - (zarzut) darmowy salon VIP dla znajomych prezesa i kontrahentów, zakup aut, dostawy sof, ginu i oprogramowania za ok. 180 tys. zł od firmy byłego lokalnego polityka, golf w delegacjach, faworyzowanie firm, odejścia księgowych [M21, M23].
+  - druga strona: kontrahent (dealer aut) twierdzi, że płacił za salon VIP w 2024; dostawca, że sofy były "po kosztach"; Bykowski przyznaje bezpłatne zaproszenia do saloniku osób, z którymi lotnisko współpracuje lub planuje współpracę; zarzut ustawiania przetargów to "bardzo poważna i bezpodstawna insynuacja" (cyt. za Onetem) [M21]. Autorów listu nazywa "sfrustrowanymi zwolennikami" Wiatrowskiego [M23].
   - Jarosław Płaszczak (dyrektor BNW UMP): wspólnicy skierowali anonimy do RN do "czynności wyjaśniająco-kontrolnych"; "To nie jest wynikiem publikacji w Onecie" [M22].
   - wicemarszałek Jankowiak: wycofał się z własnej kontroli; o zarzucie VIP: "to jest bezsensowne, po prostu nonsens"; sam z saloniku "nie korzystałem przez dziesięć lat" [M22].
   - Jaśkowiak: to nie pierwszy anonim, sprawa przekazana RN [M23].
@@ -64,8 +64,7 @@ Część dossier [Ławica](index.md). Źródła: [zrodla.md](zrodla.md). Daty KR
 - 21.10.2026: dziennikarz podróżniczy krytykuje stan saloniku biznesowego (inna strefa niż VIP, wstęp 139 zł); lotnisko: stan "zdecydowanie nie odpowiada standardom" [M9].
 - 23.10.2026 (metadane PDF; treść bez daty): uzasadnienie Prezydenta ustalenia części stałej wynagrodzenia zarządu powyżej poziomu z art. 4 ust. 2 ustawy kominowej [B5].
 - poł. XI 2026: zarząd zapoznaje się z nowym anonimowym listem, przekazanym przez członków RN z prośbą o odniesienie się do części tez; pisemne stanowisko przedstawione na "ostatnim" posiedzeniu RN, do omówienia na kolejnym; treść niejawna (relacja spółki) [M4, M5].
-- 17.11.2026: XLII sesja RMP; brak informacji o temacie lotniska.
-- 18.11.2026 (wpis 103): wpis nowego członka RN; w BIP spółki: Mariusz Wiatrowski [K1, B1].
+- 18.11.2026 (wpis 103): wpis nowego członka RN; w BIP spółki: Mariusz Wiatrowski; data uchwały o powołaniu nieznana [K1, B1].
 - 1.12.2026 (wpis 104): wymiana członka RN; wchodzi Piotr Czech [K1, B1].
 
 ## Grudzień 2026: druga fala

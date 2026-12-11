@@ -20,7 +20,8 @@ Część dossier [Ławica](index.md). Data dostępu dla wszystkich pozycji: **11
 | K4 | KRS 0000759991, CPK sp. z o.o., odpis aktualny (stan 4.12.2026) | https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000759991?rejestr=P&format=json | 11.12.2026 |
 | K5 | KRS 0000503225, PIM sp. z o.o., odpis pełny | https://api-krs.ms.gov.pl/api/krs/OdpisPelny/0000503225?rejestr=P&format=json | 11.12.2026 |
 | K6 | bizraport.pl, agregator danych KRS spółki | https://www.bizraport.pl/krs/0000003431/port-lotniczy-poznan-lawica-spolka-z-ograniczona-odpowiedzialnoscia | 11.12.2026 |
-| K7 | KRS innych portów: Kraków 0000008522, Szczecin 0000038385, Rzeszów 0000296055, Gdańsk 0000075422 | https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000008522?rejestr=P&format=json (analogicznie dla pozostałych numerów) | 11.12.2026 |
+| K7 | KRS innych portów: Kraków 0000008522, Szczecin 0000038385, Rzeszów 0000296055, Gdańsk 0000075422 | https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000008522?rejestr=P&format=json ; https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000038385?rejestr=P&format=json ; https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000296055?rejestr=P&format=json ; https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000075422?rejestr=P&format=json | 11.12.2026 |
+| K8 | rejestr.io, agregator danych KRS: strona spółki (nazwiska członków RN, m.in. identyfikacja wpisów 95-102) | https://rejestr.io/krs/3431/port-lotniczy-poznan-lawica | 403 przy pobraniu; dane z opisu wyszukiwarki, niezweryfikowane |
 
 ## BIP i dokumenty urzędowe (B)
 
@@ -54,7 +55,7 @@ Część dossier [Ławica](index.md). Data dostępu dla wszystkich pozycji: **11
 | T2 | TED 508356-2024 (23.08.2024), Ryanair, 2 054 235 zł | https://ted.europa.eu/pl/notice/508356-2024/html | 11.12.2026 |
 | T3 | TED 289982-2024 (VEAT, 16.05.2024) | https://ted.europa.eu/pl/notice/289982-2024/html | 11.12.2026 |
 | T4 | TED 845137-2025 (18.12.2025), bramki ABC | https://ted.europa.eu/pl/notice/845137-2025/html | 11.12.2026 |
-| T5 | API TED, wyszukiwanie buyer-name ~ "Ławica" od 1.01.2024 (42 ogłoszenia; numery w tabeli w 02) | https://api.ted.europa.eu/v3/notices/search | 11.12.2026 |
+| T5 | API TED, wyszukiwanie buyer-name ~ "Ławica" od 1.01.2024 (42 ogłoszenia; numery w tabeli w 02); endpoint POST, nie strona do otwarcia; adresy pojedynczych ogłoszeń jak w T1-T4 | https://api.ted.europa.eu/v3/notices/search | 11.12.2026 |
 | T6 | Profil nabywcy spółki, platformazakupowa.pl (lista ładowana JS, nieprzejrzana) | https://platformazakupowa.pl/pn/airport-poznan/proceedings | 11.12.2026 |
 
 ## Materiały spółki (S)
@@ -121,7 +122,7 @@ Nie znaleziono publikacji (11.12.2026): Gazeta Wyborcza Poznań, wPoznaniu, Codz
 | F4 | pasazer.com, Krzysztof Loga Sowiński, wyniki 2025 (7.07.2026) | https://www.pasazer.com/news/470337/poznan,potezny,wzrost,kosztow,pracy,uszczuplil,zysk,portu,w,2025,r.html | 11.12.2026 |
 | F5 | pasazer.com, zestawienie wyników finansowych Poznań | https://www.pasazer.com/wyniki-finansowe/1726/lotnisko/poznan | 11.12.2026 |
 | F6 | rynek-lotniczy.pl, M. Kieruzal, 9.07.2026 | https://www.rynek-lotniczy.pl/wiadomosci/poznanlawica-ponownie-na-plusie-ponad-25-mln-zl-zysku-netto-28344.html | 11.12.2026 |
-| F7 | pasazer.com, ruch 2025 (20.01.2026) | https://www.pasazer.com/news/469285/port,lotniczy,poznan,lawica,z,rekordowym,wynikiem,w,2025,roku | 11.12.2026 |
+| F7 | pasazer.com, ruch 2025 (20.01.2026) | https://www.pasazer.com/news/469285/port,lotniczy,poznan,lawica,z,rekordowym,wynikiem,w,2025,roku.html | 11.12.2026 |
 | F8 | pasazer.com, Raport TOP8 2025 (23.02.2026) | https://www.pasazer.com/news/469486/raport,top8,polskich,lotnisk,w,2025,r.html | 11.12.2026 |
 | F9 | dlapilota.pl, ULC o przewozach 2025 (23.04.2026) | https://dlapilota.pl/wiadomosci/polska/ulc-przewozy-pasazerskie-w-polskich-portach-lotniczych-w-2025-roku | 11.12.2026 |
 | F10 | pasazer.com, dokapitalizowanie 47 mln zł (data publikacji nieustalona) | https://www.pasazer.com/news/41036/poznan,dokapitalizowany,kwota,47,mln,zl.html | 11.12.2026 |
@@ -133,7 +134,7 @@ Nie znaleziono publikacji (11.12.2026): Gazeta Wyborcza Poznań, wPoznaniu, Codz
 |---|---|---|---|
 | E1 | UEFA: Polska-Austria 1:3, 21.06.2024, Berlin | https://www.uefa.com/euro2024/news/028e-1b2fd89c865d-3a0cd3bc019e-1000--poland-1-3-austria-rangnick-s-men-break-through-in-berlin | 11.12.2026 |
 | E2 | Sky Sports: Polska-Austria, relacja | https://www.skysports.com/football/poland-vs-austria/report/500399 | 11.12.2026 |
-| E3 | UEFA: Niemcy-Szkocja 5:1, 14.06.2024, Monachium (mecz otwarcia) | https://uefa.com/euro2024/news/028e-1b2203012638-25d41b72cf92-1000--germany-5-1-scotland-hosts-hit-ground-running-in-munich | 11.12.2026 |
+| E3 | UEFA: Niemcy-Szkocja 5:1, 14.06.2024, Monachium (mecz otwarcia) | https://www.uefa.com/euro2024/news/028e-1b2203012638-25d41b72cf92-1000--germany-5-1-scotland-hosts-hit-ground-running-in-munich | 11.12.2026 |
 
 ## Porównania (C)
 
@@ -147,7 +148,7 @@ Nie znaleziono publikacji (11.12.2026): Gazeta Wyborcza Poznań, wPoznaniu, Codz
 | C6 | dlapilota.pl, stanowisko Portu Lotniczego Łódź o kontroli | https://dlapilota.pl/wiadomosci/polska/stanowisko-portu-lotniczego-lodz-dotyczace-kontroli-przeprowadzonej-przez-urzad | 11.12.2026 |
 | C7 | NIK, Port Lotniczy Lublin S.A., I/24/002/LLU (2025) | https://www.nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,llu~i_24_002_202504091628361744208916~id2~01,typ,kj.pdf | 11.12.2026 |
 
-## Akty prawne (L), teksty z ELI Sejmu
+## Akty prawne (L): ELI Sejmu, ksh (L1-L3) wg serwisów z tekstem ustawy
 
 | ID | Akt | URL | Dostęp |
 |---|---|---|---|

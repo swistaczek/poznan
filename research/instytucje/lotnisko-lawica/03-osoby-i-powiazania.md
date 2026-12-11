@@ -16,8 +16,8 @@ Część dossier [Ławica](index.md). Źródła: [zrodla.md](zrodla.md). Osoby p
 |---|---|---|---|
 | Grzegorz Bykowski | prezes | 26.07.2024 (wpis 80, 18.09.2024) | członek zarządu od 2009, wiceprezes od 2013, od 2017 wiceprezes ds. handlowych; 2006-2009 dyrektor w Departamencie Gospodarki UMWW [M32, K1]. Kadencja 3 lata [M32]. Publicznej afiliacji partyjnej nie znaleziono |
 | Agnieszka Szymankiewicz | wiceprezes | 10.02.2025 (wpis 85, 17.03.2025) | wcześniej m.in. wiceprezes Poznańskiego TBS (2019-2024), prezes Leszczyńskiej SIM, zastępca dyrektora Wydziału Gospodarki Nieruchomościami UMP, dyrektor IAS w Poznaniu [M27] |
-| Mariusz Wiatrowski | prezes (były) | 2006-2022 | odwołany 2.09.2022 bez podania przyczyny [M36, M37]; wg GW "związany politycznie z ZChN i AWS, ale uchodził za specjalistę" (relacja [M35], jedno źródło) |
-| Zbigniew Ławnicki | wiceprezes (były) | 13.09.2022-25.07.2024 | wg GW kandydat PPL na prezesa, nominację wspierali poseł Szymon Szynkowski vel Sęk i minister Marcin Horała (PiS); pozostali wspólnicy się nie zgodzili (relacje [M35], [M33], jedno źródło) |
+| Mariusz Wiatrowski | prezes (były) | 2006-2022 | odwołany 2.09.2022 bez podania przyczyny [M36, M37]; wg GW odwołanie z inicjatywy PPL (relacja [M35], jedno źródło) |
+| Zbigniew Ławnicki | wiceprezes (były) | 13.09.2022-25.07.2024 | wg GW kandydat PPL na prezesa, nominację wspierali poseł Szymon Szynkowski vel Sęk i wiceminister, pełnomocnik rządu ds. CPK Marcin Horała (PiS); pozostali wspólnicy się nie zgodzili (relacje [M35], [M33], jedno źródło) |
 
 Rzecznicy spółki: Błażej Patryn (2024-2025, spór zbiorowy) [M30]; Marcin Wesołek (XII 2026) [M4, M5, M7]. Data objęcia funkcji przez M. Wesołka nieustalona.
 
@@ -31,12 +31,12 @@ Rzecznicy spółki: Błażej Patryn (2024-2025, spór zbiorowy) [M30]; Marcin We
 | Andrzej Skałecki | członek | 20 (10.10.2007) | Zarząd Województwa [B3] |
 | Anna Fugielska | członek | 93 (24.11.2025) | nieustalone |
 | Mariusz Wiatrowski | członek | 103 (18.11.2026) | nieustalone |
-| Piotr Czech | członek | 104 (1.12.2026) | nieustalone; w 2021 r. powołany na dyrektora Lotniska Chopina (PPL) [M40] |
+| Piotr Czech | członek | 104 (1.12.2026) | nieustalone; zbieżność imienia i nazwiska z dyrektorem Lotniska Chopina (PPL) powołanym w 2021 r. [M40]; tożsamość niepotwierdzona [do weryfikacji] |
 
 - Przewodniczący RN: BIP spółki go nie wskazuje [B1].
 - M. Wiatrowski w RN: członkostwo potwierdzone dwoma źródłami urzędowymi (BIP, KRS). Że to ta sama osoba co prezes 2006-2022: bardzo prawdopodobne (identyczna maska danych w KRS), bez potwierdzenia w mediach. Uchwała, data i wspólnik wskazujący: nieznane [B1, K1].
 - N. Weremczuk nadzoruje w UMP Aquanet, Veolia Energia i ZZO; zasiada w RN Ławicy jako wiceprzewodnicząca [B11].
-- Odeszli od 09.2024: m.in. dawni przedstawiciele PPL (w tym przewodniczący RN, wpis 82 z 6.11.2024) i Jerzy Stępień, przedstawiciel Miasta w RN od 2002 r. (wpis 96) [K1, B3]. Adam Sanocki, członek zarządu PPL S.A. od 16.04.2024, odwołany 26.08.2026 [M11]; w RN Ławicy wg agregatora danych KRS wpisami 95-102 (identyfikacja pośrednia) [K1].
+- Odeszli od 09.2024: m.in. dawni przedstawiciele PPL (w tym przewodniczący RN, wpis 82 z 6.11.2024) i Jerzy Stępień, przedstawiciel Miasta w RN od 2002 r. (wpis 96) [K1, B3]. Adam Sanocki, członek zarządu PPL S.A. od 16.04.2024, odwołany 26.08.2026 [M11]; w RN Ławicy osoba o masce zgodnej z jego imionami, wpisy 95-102 [K1]; identyfikacja wg agregatora (rejestr.io) [K8], niezweryfikowana.
 
 ## Wspólnicy i ich przedstawiciele
 
@@ -81,8 +81,8 @@ Rzecznicy spółki: Błażej Patryn (2024-2025, spór zbiorowy) [M30]; Marcin We
 | Marcin Gołek | wymieniony w zarzucie | zastępca z nominacji Prezydenta; afiliacja nieustalona |
 | Natalia Weremczuk | wiceprzewodnicząca RN | zastępczyni Prezydenta [B11] |
 | Marek Woźniak, Wojciech Jankowiak | Zarząd Województwa (wspólnik 24%) | KO, PSL [M42] |
-| Grzegorz Bykowski | prezes | brak publicznej afiliacji; w 2022 r. wg GW bronione przez Miasto i Województwo przed PPL [M35] |
-| Mariusz Wiatrowski | b. prezes, członek RN od 18.11.2026 | historycznie ZChN/AWS wg GW [M35] |
+| Grzegorz Bykowski | prezes | brak publicznej afiliacji; w 2022 r. wg GW broniony przez Miasto i Województwo przed PPL [M35] |
+| Mariusz Wiatrowski | b. prezes (2006-2022); członek RN od wpisu 18.11.2026 (tożsamość z b. prezesem bardzo prawdopodobna, bez potwierdzenia medialnego) | nieustalona |
 
 Spór ma wymiar polityczny (radna PiS wobec władz KO Miasta i KO-PSL Województwa) i wewnątrzfirmowy (wskazany przez Prezydenta konflikt b. i obecnego prezesa). Żaden z nich nie przesądza o prawdziwości zarzutów.
 
@@ -90,5 +90,5 @@ Spór ma wymiar polityczny (radna PiS wobec władz KO Miasta i KO-PSL Województ
 
 - Stowarzyszenie zwykłe "Odpowiedzialny Poznań" (bez wpisu do KRS), ewidencja stowarzyszeń zwykłych Miasta Poznania nr 337, wpis 3.03.2021, zmiana 25.09.2024; reprezentowane przez przedstawiciela; bez statusu OPP [B16, W2].
 - Deklarowane cele: edukacja, rodzina, sprawy miasta, m.in. "komentowanie spraw bieżących w Poznaniu i Wielkopolsce" [W1, B16].
-- Profil: konserwatywny i prorodzinny; prezes stowarzyszenia podpisał w 2024 r. stanowisko Koalicji dla Życia i Rodziny [W3]; portal często krytykuje władze miasta i relacjonuje stanowiska radnych PiS [W4]. Formalnych powiązań partyjnych stowarzyszenia ani autora nie znaleziono.
+- Profil: konserwatywny i prorodzinny; prezes stowarzyszenia podpisał w 2024 r. stanowisko Koalicji dla Życia i Rodziny [W3]; portal krytykuje władze miasta i relacjonuje stanowiska radnych PiS, np. [W4], [M12]. Formalnych powiązań partyjnych stowarzyszenia ani autora nie znaleziono.
 - Autor tekstu z 10.12.2026: Szymon Woźniak; ten sam autor 7.12.2026 pisał o sondażu IBRiS zleconym przez miasto, bez wątku lotniska [M7, M12]. W przejrzanym okresie (27.11-10.12.2026) jedyny tekst portalu o Ławicy [W5]. Tytuł nawiązuje do sformułowania "prywatny folwark" z listu z 2025 r.

@@ -53,7 +53,7 @@ POTWIERDZONE = dokument urzędowy albo co najmniej 2 niezależne źródła. JEDN
 | UMWW nie przeprowadził w 2025 r. własnej kontroli spółki | POTWIERDZONE | M22, B14 |
 | Uchwała NZW nr 2/2024 i uzasadnienie Prezydenta z art. 4 ust. 3 ustawy kominowej istnieją | POTWIERDZONE (dokumenty) | B13, B5 |
 | Wniosek radnej do marszałka o audyt i zabezpieczenie dokumentacji | JEDNO ŹRÓDŁO | M7 |
-| Zapowiadana w 2025 r. druga kontrola z udziałem UMWW się nie odbyła | JEDNO ŹRÓDŁO (zajawka) | M8 |
+| Zapowiadana w 2025 r. druga kontrola z udziałem UMWW się nie odbyła (wiersz wyżej: własna kontrola UMWW, z której wicemarszałek zrezygnował; tu: zapowiedziana druga kontrola z udziałem pracowników UMWW; czy to ta sama kontrola, nieustalone) | JEDNO ŹRÓDŁO (zajawka) | M8 |
 | Umowa marketingowa z Ryanair DAC 23 000 016 zł bez ogłoszenia (13.10.2025-31.12.2026) | JEDNO ŹRÓDŁO (urzędowe) | T1 |
 | Zatrudnienie 410 FTE (2024), plan 493 etatów na koniec 2025 | JEDNO ŹRÓDŁO (raport na zlecenie spółki) | S1 |
 | Wg Gazety Wyborczej odwołanie Wiatrowskiego w 2022 r. z inicjatywy PPL za rządów PiS | JEDNO ŹRÓDŁO (relacje wtórne) | M35, M33 |
